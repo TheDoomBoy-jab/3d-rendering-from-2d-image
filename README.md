@@ -30,3 +30,17 @@ See `results/cnn_content_holdout/metrics.json` for epoch history, `split.json` f
 ## Mesh export
 
 `python export_voxel_mesh.py results/cnn_content_holdout/test_predictions.npz results/cnn_content_holdout/prediction.obj` exports exposed occupied-voxel faces without extra dependencies. This yields a blocky OBJ mesh, not a Marching Cubes surface.
+
+## Try your own image
+
+With trained weights available, run:
+
+```sh
+python predict_image.py --image /path/to/shoe.jpg
+```
+
+The default checkpoint is `results/cnn_content_holdout/best.weights.h5`. It is available in the local training checkout but excluded from Git; on a fresh clone, run the CNN training command above or supply your own compatible checkpoint with `--weights`. Cross-attention checkpoints also require `--architecture cross-attention`. Install Matplotlib for the preview.
+
+The command writes `preview.png`, `prediction.npy`, `prediction.obj`, and `result.json` into `results/inference/`; use `--output /path/to/folder` to change the destination. The OBJ can be opened in a mesh viewer such as Blender. If no voxels are occupied, it reports that result and omits the mesh. Repeated runs replace the files in the output folder.
+
+Use one centered shoe-like object, preferably with a plain background and a view similar to the training images. The input is resized to 64×64 and uses the same preprocessing as training. Other object categories, clutter and unusual views may produce poor or generic shapes. This is an exploratory 32³ occupancy model; an arbitrary photo has no measured reconstruction accuracy without a paired 3D target.

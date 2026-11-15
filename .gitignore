@@ -5,3 +5,4 @@ __pycache__/
 *.zip
 *.weights.h5
 results/**/test_predictions.npz
+/results/inference/

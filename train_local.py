@@ -38,11 +38,16 @@ def signed_distance(occupancy):
     return np.clip((distance_transform_edt(~inside) - distance_transform_edt(inside)) * spacing, -1, 1).astype('float32')
 
 
+def load_image(path):
+    """Use the same RGB resize and normalization for training and inference."""
+    with Image.open(path) as image:
+        return np.asarray(image.convert('RGB').resize((64, 64)), dtype='float32') / 127.5 - 1
+
+
 def load_samples(pairs):
     images, targets = [], []
     for _, image, voxel in pairs:
-        with Image.open(image) as im:
-            images.append(np.asarray(im.convert('RGB').resize((64, 64)), dtype='float32') / 127.5 - 1)
+        images.append(load_image(image))
         targets.append(signed_distance(np.load(voxel, allow_pickle=False)))
     return np.stack(images), np.stack(targets)
 
