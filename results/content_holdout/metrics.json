@@ -1,0 +1,95 @@
+{
+  "mean_training_shape_baseline": {
+    "tsdf_mae": 0.042265258729457855,
+    "mean_voxel_iou": 0.3497080447237018
+  },
+  "architecture": "compact image-patch encoder + voxel cross-attention, trained from scratch",
+  "note": "Subset experiment; not the pretrained ViT notebook and not proof of generalization to other datasets",
+  "seed": 42,
+  "available_pairs": 3300,
+  "selected_pairs": 384,
+  "epochs": 8,
+  "batch_size": 4,
+  "tensorflow": "2.21.0",
+  "seconds": 121.36542733300303,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.056111101450315164,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.16031119227409363,
+        "mean_voxel_iou": 0.22157656489785602
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.03322942621672331,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.12076641619205475,
+        "mean_voxel_iou": 0.089675893060168
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.03147363548736964,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.13294605910778046,
+        "mean_voxel_iou": 0.20894088777898573
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.031193164107737256,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.1269998550415039,
+        "mean_voxel_iou": 0.1934023201686274
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.03106738996705902,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.118796207010746,
+        "mean_voxel_iou": 0.14762388760824272
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.03079770302483395,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.12541577219963074,
+        "mean_voxel_iou": 0.20636825866991193
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.030737094581127167,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.1175646260380745,
+        "mean_voxel_iou": 0.14533730269817435
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.03067802857440799,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.11906655132770538,
+        "mean_voxel_iou": 0.17435174737104328
+      }
+    }
+  ],
+  "test": {
+    "samples": 58,
+    "tsdf_mae": 0.11609984934329987,
+    "mean_voxel_iou": 0.1496404128305267
+  },
+  "checkpoint_reload_verified": true
+}

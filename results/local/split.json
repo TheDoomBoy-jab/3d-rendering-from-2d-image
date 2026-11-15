@@ -1,0 +1,1928 @@
+{
+  "train": [
+    {
+      "id": "shape_002705",
+      "image_sha256": "d82dd8448a72b910b97d07df31baef61110b7168f78c9a4de456b915a85875c3",
+      "voxel_sha256": "9fb07e830cb5bdbf4599d5db244a3351ef4c68ac3ff6d6c75b64843fe732f7a5"
+    },
+    {
+      "id": "shape_001662",
+      "image_sha256": "92eaec59c9771c46531b919f826f5f1482fa34368c3822e92f67e681b4abd279",
+      "voxel_sha256": "c423dec423f04182e8136c5d701640b41c81b3850df09d4961ae40b3a0fafa92"
+    },
+    {
+      "id": "shape_000285",
+      "image_sha256": "f9e1cc57b519fb8a9a73ee6e68ee0ea964bd1164f87b8040c678d43d3bb72f32",
+      "voxel_sha256": "6d00b76647605f48e5b3a90d1e8a5f18858a1899aa71ac3a32e7d77e627a46fb"
+    },
+    {
+      "id": "shape_002262",
+      "image_sha256": "f200589aa4259b83e520fb93fe4742bee40bf8324dfd1d49d0750f044b075ebf",
+      "voxel_sha256": "51f7ec8ffb6343ced141df4fddafa3931ec2d63be28f1972964c7b66e1809aae"
+    },
+    {
+      "id": "shape_002815",
+      "image_sha256": "b677d7469269e6207b7f1817fac91da85e261e93d941de9af0641a8df6219287",
+      "voxel_sha256": "6f574a0f645f297155e436e31e39d7c208d1e431e743071398f901068495985b"
+    },
+    {
+      "id": "shape_000282",
+      "image_sha256": "a921449529d692720485a974329aaccf40407cae5f30aef17d3dc762ccf9ad3d",
+      "voxel_sha256": "2240d43377f740a36c238e2e6f12e685703c506ea69334c501355672abeb16ae"
+    },
+    {
+      "id": "shape_002697",
+      "image_sha256": "f0058d8ca88e31efef7979e677fff97d24a2a1c32b5fe964983f9b6ccb712750",
+      "voxel_sha256": "e6960ae215c25ed9eaec97be8e3ab4f9403ece7a686220062a3a0aa5570bcae5"
+    },
+    {
+      "id": "shape_000070",
+      "image_sha256": "d52c3a3aa718b0ec4356d6803f33e275471b12f9c4e01dada2c6aec6a38a3518",
+      "voxel_sha256": "8643f5f2146103a9e0f2f4483f2bb90bffa027409b290884e8b31c9f82a6c218"
+    },
+    {
+      "id": "shape_001157",
+      "image_sha256": "fb7b1229d0b95fa7a899070f1e9856c32651663c3fe9663a8eb5bf0ec8386e39",
+      "voxel_sha256": "2b168cfe782ee1660ec224cde52796b7efc43ba36e3d8ed9781d96b3cb745023"
+    },
+    {
+      "id": "shape_002176",
+      "image_sha256": "feaada27bd8d66441be6f593c2d9cae8ad69bdf2f3c352ad3e9537a6f79adf85",
+      "voxel_sha256": "14ab9cd3e026738e8473a7e5a5c00d2e2b98fd42a8afadb7e12445b656cb007d"
+    },
+    {
+      "id": "shape_001980",
+      "image_sha256": "40a563f28e03ae4f3e74c9c9a8be64415e9e01fa51d37194a00dc1e05f329567",
+      "voxel_sha256": "21beb279a5a2f888e39ef4ed3b3addb1e5e10e37cf82074e69ee34f7d2c594f7"
+    },
+    {
+      "id": "shape_001721",
+      "image_sha256": "8337ca7b225296543c9e9a591c4f8f0548bc6c401afd774fb1a8465a092eedc8",
+      "voxel_sha256": "0796f9edcd4fab44d68fdb932514786ebf4170b8144cbb6765d34128364fd88c"
+    },
+    {
+      "id": "shape_000920",
+      "image_sha256": "c389223347f5b4ed93f9a292a6ab4982582307b786b26e3671f83980fc912930",
+      "voxel_sha256": "14a6b08ed180d2060e6bb218c27295d944e7c2b9cf4b5dae94085124e613ac5c"
+    },
+    {
+      "id": "shape_001982",
+      "image_sha256": "36d64b83f3da10c9cd09ca62f63a9296b2a0ff61880a74f073bb369ca4f43132",
+      "voxel_sha256": "690e29f3451ccee745f2ff7c854e2da44e8eac155c142e7194442463acfc6a73"
+    },
+    {
+      "id": "shape_002495",
+      "image_sha256": "0b180fd1b175f7c83c99bc09af9080bccad4b361f3edd70ee0ebb00050d7ca6a",
+      "voxel_sha256": "34d3e26e801465ebb01ebe0563ddbd827282449cc7772324e71052ba1bc0c7e0"
+    },
+    {
+      "id": "shape_002371",
+      "image_sha256": "877fc16006ba23a639e8fcd34a1abd341445bdadeb1922657b861e153e1b9565",
+      "voxel_sha256": "0cf28daa2a8824b1428924cf49a3429cd6b0754d96c34774f875fcf95618c5ca"
+    },
+    {
+      "id": "shape_001659",
+      "image_sha256": "ce02d6779be7c721baeda37e9f404d5c0e8549d66449bf74b237acdaafe3d52b",
+      "voxel_sha256": "8717664ed45f399bced78daf2bd518ea5fe124736f8f2c3b605693e091a59946"
+    },
+    {
+      "id": "shape_002587",
+      "image_sha256": "d3d067a9b1099544bba88fe624c206ea06c73bd13f342db03f8b6aab47ef4520",
+      "voxel_sha256": "6e2b7dc8a05d3c9f298fdd10923821fd5b40e0fc385b8cb20f9d6d1b7c83c5f4"
+    },
+    {
+      "id": "shape_000017",
+      "image_sha256": "f150c076fb7ab56b534bf1b0220d10c8c9d6973ae9bc24f09252dc2a8f2abb6d",
+      "voxel_sha256": "84dfe6bda8644f9d15eac29b0d4d454f2eb6b18545d5525f63f39e42aa035d5d"
+    },
+    {
+      "id": "shape_000530",
+      "image_sha256": "b91a5823644c870d3f6cb3e1c25c29965815ab1469acf39848574844d3b8507f",
+      "voxel_sha256": "db3754e4191c986bdf6ab258e1cc57113616316d6ab4f5d69ea15d698ec8a426"
+    },
+    {
+      "id": "shape_000352",
+      "image_sha256": "6ac85572c0cd983726d91b6b02a27f46a7c96a38dac72ab4ef3a38806fa2897a",
+      "voxel_sha256": "f37b3c846a2ff6ec20e6729e988175e63cb3fb0962e621d2b548134647dc0d26"
+    },
+    {
+      "id": "shape_001895",
+      "image_sha256": "a48a7a5d52645850ad93da82396404a29b6e9230498b0fa1a8e442c630b5baf4",
+      "voxel_sha256": "63b0b17a8ee58a62b44619ba37b6246e9762e83120f3e32ba6e092a8dacff0ce"
+    },
+    {
+      "id": "shape_002331",
+      "image_sha256": "347400b78b4e67457fcf0c2011ef51d37bbdcd67348776503167cc9a5dd8aa4c",
+      "voxel_sha256": "d217def5e681740b0771a3ab3f116f54a183d358d584e7151f2a49eea8377c74"
+    },
+    {
+      "id": "shape_000125",
+      "image_sha256": "f2aa263ab048fc4ea1cecfbdf68872c10ebf3cc251383fa93bdf3b5c122826a2",
+      "voxel_sha256": "53abd8a7d75ae259c637df674f24a9c32962b3d8d8da9da0a5fa7c339cd1846c"
+    },
+    {
+      "id": "shape_002114",
+      "image_sha256": "9a6c932af94903ee28532e2ead142fb57331369cfbad90e29d1ac18eb8c05a34",
+      "voxel_sha256": "435d5d2bc952fb78fe3978e9c39880dbf36bc02eb6f61771225085e00a1b4056"
+    },
+    {
+      "id": "shape_000008",
+      "image_sha256": "42cdcb0c25dd1748ba4f080e1864e786265341e9328b09cdaae53cd832b022ef",
+      "voxel_sha256": "45a7c2a5f15a895f93c1a5b863c9c0c2bab925d5dde2cbfb483f18ba21190cad"
+    },
+    {
+      "id": "shape_000028",
+      "image_sha256": "3eefb2cf497da8dbf4e8817e042081dfd8cdf4cc177965b0827e306074679814",
+      "voxel_sha256": "f0f58c5546331a613e59f5b6154fc68236793c4265b4bbdb55bb6af2f85b1226"
+    },
+    {
+      "id": "shape_001104",
+      "image_sha256": "5d56e16a3f55dfe3c99daa283d5305a4560a28bdb3d555406f2de1b94ae74a60",
+      "voxel_sha256": "e69e06ec11f754a4bab9a5fc64f2834fa8a6f42ab4ccb8807905bff085691188"
+    },
+    {
+      "id": "shape_002915",
+      "image_sha256": "a12c12f6ebebe4a2b95bf1dda4aca8ee76193a18d859e2cb0e2f0ff68f4cb086",
+      "voxel_sha256": "c0fa6d8c1b75680d0868c468115a67352f2c126107c533e58f9046c7aeace5ee"
+    },
+    {
+      "id": "shape_001517",
+      "image_sha256": "cf5e69cdc3d325f9ffc56774aab84812762f6e4f7d77cf4fecaeed67fc16d129",
+      "voxel_sha256": "3c2748de62e68ed82a6f0135cabefbe1a432c134a1a4a4f00f2a6c638ddb5efb"
+    },
+    {
+      "id": "shape_003261",
+      "image_sha256": "b8fdd93e5f203608ac513093188538a091703ebe2268417220d7b239384b3a53",
+      "voxel_sha256": "cfedf452bf73bf23af2a42e4a410f7b2f12f74f46cda134254b5b63fe0d32c32"
+    },
+    {
+      "id": "shape_001668",
+      "image_sha256": "fe6dc33371b7c828ad40d99d722404cba1df9b10f601cfcd84503a983ece65d9",
+      "voxel_sha256": "9137b563167418c5279fcd9322c43f10aae18e8e6913de71881861a5d48f14f4"
+    },
+    {
+      "id": "shape_000293",
+      "image_sha256": "41dc9ee31ee4e891cc01606614b096b80f6d7887eeec908992b377881f28618e",
+      "voxel_sha256": "8c76890de011ec4a55d98066e67bde0d7fbdf225e5497f57ae15f7529d296ab4"
+    },
+    {
+      "id": "shape_000303",
+      "image_sha256": "702884969e087cf1bb91695e525a5917fe14fd62dea0123dd189dba674b10cc0",
+      "voxel_sha256": "1ccb2e3b60127eb46a43aa7aaaff45778e08682e314884ac524697bd7fd8b4fb"
+    },
+    {
+      "id": "shape_000192",
+      "image_sha256": "f779c604916bad45030ecc01d0e4067f32b344ea71563eb8be4a8ab3c6da8d22",
+      "voxel_sha256": "a8f7fa54cc7cd0628ed70fee358866774b7d222d88f15db258a9bef98f8fc933"
+    },
+    {
+      "id": "shape_000557",
+      "image_sha256": "0a1a7fb8c89839d01c5c507dcae5640878a43e0abb04b0d101247ce7db3beb32",
+      "voxel_sha256": "513d23829225b55c2d060b9845e856593ef67e24c299f04c4d920475f78a51bc"
+    },
+    {
+      "id": "shape_001260",
+      "image_sha256": "4ea283029d0fcc086da16726adfefd3e6e724fb5a0e08ea091807fb785b7a300",
+      "voxel_sha256": "3b1706a3882fa352fb5411935e497ede13a7fa5cecfaa2ee5bb2f0c0ec5a8be2"
+    },
+    {
+      "id": "shape_000078",
+      "image_sha256": "65da658e8fab7de0a5d050de57e5ac84588e0ac2933e0097524ae94db1cd3bd7",
+      "voxel_sha256": "d7aaa3cb7b074d7450b81942877a87132155c7d0a3abe1ff2669d687a4865290"
+    },
+    {
+      "id": "shape_000310",
+      "image_sha256": "487a3d3ec57e733de02caf9c4a183005b2a66a5574dfc41c88f3e0ac302e5911",
+      "voxel_sha256": "15ced7e8ea6bd4934e5b2f90edf18b951fce125072c9b6e83ba6e55c7935d6d5"
+    },
+    {
+      "id": "shape_003224",
+      "image_sha256": "79e1d9d75a536065d17ae475591798cbef9a9cd1ca53796f4ebe6760a14e8449",
+      "voxel_sha256": "ab1ca2937601730ed00c4ff7759b21cf515445becce97b763a311fc7da287ff3"
+    },
+    {
+      "id": "shape_000514",
+      "image_sha256": "b0c3040dd5ac3936ded9aa7f62022ad9014ce194fb4b429d0e325ab0517b8046",
+      "voxel_sha256": "324c9200195b43d511dfe7ffd3c91b65929e5b9b52c99f71e2126c5d5cdbd135"
+    },
+    {
+      "id": "shape_000129",
+      "image_sha256": "a2a39427f097cc6554b252e9fd4a161fb501bba0dd59ac26f0f6cf9a89ed61e6",
+      "voxel_sha256": "ad8533542eae7066fff45e7a80fa06f357c2d2a9a8839e8b3159126a71b24aa4"
+    },
+    {
+      "id": "shape_003202",
+      "image_sha256": "de9618ebb19ad8cb5d04c435a38433742e9db3b9f498f9089697f99c05e54501",
+      "voxel_sha256": "2f832162e6d052c35d453931b9c013c553340011aebb682f8132ebeb3a9d8dff"
+    },
+    {
+      "id": "shape_002089",
+      "image_sha256": "126d43312e2f5e2a342351d6ad5e724b3d1e4c31117ebfd58bcc4b43893aed4e",
+      "voxel_sha256": "a0a2c0b42dace93c387b6d6367d1c183f5f145238668b47cb10d51d31c3fbc9a"
+    },
+    {
+      "id": "shape_000554",
+      "image_sha256": "cc2e73596822e85c8b555aa795bd18e8eddf61c56197c330e6ad2e0b20a361fc",
+      "voxel_sha256": "1a588944004b2e5db84f29f8649024845fa7e3821de45d7a5126daf1e3fee51e"
+    },
+    {
+      "id": "shape_002878",
+      "image_sha256": "0b5d679992a72ed3cd5b420693703d9a4929846cd820d8ff031459082ff45388",
+      "voxel_sha256": "20507301a007b384c3456076a3ada6eb54b7a06d342b4ae39d29ca314c71b27d"
+    },
+    {
+      "id": "shape_002823",
+      "image_sha256": "1aa3f45868439ff2f03016ea054fc3a3ab2f56583bcca32875460a4b247df722",
+      "voxel_sha256": "c5cc7f5b496a51698a760f03499c3f01a1518bf95d8adfd639eb891dab10a174"
+    },
+    {
+      "id": "shape_001570",
+      "image_sha256": "9d47299095948b1ab4efe7eb890e6d2326fda6e8e7b6666c7d6d744217af0c94",
+      "voxel_sha256": "9f7d53c2d46ce570aaa57d7952686e8ab862ff4f248085f839a7594047c98510"
+    },
+    {
+      "id": "shape_002933",
+      "image_sha256": "43a3bd4eec2ee8d180e9d908c9166443148b598a40c95441d08b469756b2145e",
+      "voxel_sha256": "965e6b2ea6b1aa80b30f65696a7ea51f32185adda74b62da11849c1c81cf438d"
+    },
+    {
+      "id": "shape_000763",
+      "image_sha256": "46373efa9ba7873d8849e235b45f6f27f0258c0a736b5d1874548f6a24fc3073",
+      "voxel_sha256": "1e44e41ef8fda160250abfda3dbd81c540011352169a2876e1c0c48df6222857"
+    },
+    {
+      "id": "shape_003129",
+      "image_sha256": "4dd92cd43824e84c666a3f05858503c98cf13c3f0deec6bf7acfd17e9ab10046",
+      "voxel_sha256": "767265e50346bc26a13513be0cc8b892c8a22a6eb2c04fcf9093f6d9bd5f6c48"
+    },
+    {
+      "id": "shape_001589",
+      "image_sha256": "dd5bb1c022954294391bdfef08d7d4920fa4aece38730360920890646be1357f",
+      "voxel_sha256": "2fcfc8ea77db152c0a08087c92e38e5d4cd094db297d2264d08d6802ec15c3fd"
+    },
+    {
+      "id": "shape_000889",
+      "image_sha256": "81a90020fa24fb54a703a820679a4fc3304a06a44d96bb64a946a31aac544075",
+      "voxel_sha256": "138ef74e0e267691049b9cd55fb69dcc693da5c1e73c5e2cf61fe1988c7c342d"
+    },
+    {
+      "id": "shape_000519",
+      "image_sha256": "332a37db85e5fa589d01011b9db819c5a0fe01333f9401b31dad41c8eb7c492c",
+      "voxel_sha256": "b926e3b67b6295a29a344b47f0811f43f0eca4315826295ceadbc4c4f9fc21f4"
+    },
+    {
+      "id": "shape_001998",
+      "image_sha256": "28b75dccf19dca161270db1dbd783a1240f98281f219b677f838e0a7f440d720",
+      "voxel_sha256": "458938b3d1b43f13b28a04903feac86da4af95d9bcdf80941dca000af3547964"
+    },
+    {
+      "id": "shape_002930",
+      "image_sha256": "9ecaee3b2dc27de10d51317b6c6f1ea1be38a1f9196388cf6acf2fe386d41b63",
+      "voxel_sha256": "09434c8c28f2398890f261854ca30564732bc21018a5a56fa6f5051df832ccbc"
+    },
+    {
+      "id": "shape_003070",
+      "image_sha256": "01e8b86a05fa6eccf9e99a1dde160fce5a44205b632a561b5208d65e2664d08c",
+      "voxel_sha256": "01008d9882f09bfdbe394bd77cac0458d9e3d4ec1eed77039925bcf4e24bc928"
+    },
+    {
+      "id": "shape_001738",
+      "image_sha256": "512e56021b513526c6620abf4966a211da63bd23b6fe36633ed657dd41455a33",
+      "voxel_sha256": "1ee43cbd0235e2ac6a3da1654e125e5432fd8af32f068afdf88806e1291351a6"
+    },
+    {
+      "id": "shape_002227",
+      "image_sha256": "a7a5d67f11cea5b87372e6a09c5a76e05dfa806fbdd6efa0644f105c43d0c1b5",
+      "voxel_sha256": "c7427c0112ce54295eec9ed0ad6bb7a2c8f90ceb16ab7837c3f541fb8637b877"
+    },
+    {
+      "id": "shape_002744",
+      "image_sha256": "2f6eb8b942545d98b9dfcfe48aae437c0f09dc72b53fae98e02d34a01ae7c45d",
+      "voxel_sha256": "72554ddc4edf2dae788225c6b72682023291475750d22b68300486e0c88c127a"
+    },
+    {
+      "id": "shape_002159",
+      "image_sha256": "6d77ec8860677172665081e17ce970a781bf7f742fbaa6cc5a9e6ee4afdc3fab",
+      "voxel_sha256": "d9b859b240cfc4c4ab33dcb06800113185b813a7aab446a8792c8f75ad1bbff5"
+    },
+    {
+      "id": "shape_003017",
+      "image_sha256": "904c919fb0ef52f32947276dcdc78fff769a6502caee8412438d7bdb28f49143",
+      "voxel_sha256": "6f31933b91987e7eed728061e7ef739b05f3e17034fe972da228236b5f84995b"
+    },
+    {
+      "id": "shape_002413",
+      "image_sha256": "370b5516af0d7eca44e37466bbe7668653bbe9f0e4c3a72a6bfbd80d5cb757ff",
+      "voxel_sha256": "decdca7565255cb3935d13ee067404d4395ed6c62e1f0af1a44f3736d6167b5d"
+    },
+    {
+      "id": "shape_002842",
+      "image_sha256": "c37df333bd08901df075972cd76d5678181df00714cbd9aec9b6071bce0e94b3",
+      "voxel_sha256": "b3196e611a52c0aa8e6b6fe8a0ce1b8ed1c5f1645e935ff1f822dad5cfa5b10a"
+    },
+    {
+      "id": "shape_001959",
+      "image_sha256": "23c20ba2c0f1e252afc893b721c33653241fde1e591135c6fa15d1562f90a2cf",
+      "voxel_sha256": "7330f93ffeca7ce44e393642036f88825329f0b78397308a0f3a6b2269e1be67"
+    },
+    {
+      "id": "shape_002580",
+      "image_sha256": "a08cde70fb996f63ac6752d5f322305d8e79e97f3c9a307af46d2ae0f4e155bd",
+      "voxel_sha256": "8e2dfa92a20193f58d890a736f09302878d4a8feac3174e5f1d1a6fef977ae3a"
+    },
+    {
+      "id": "shape_003237",
+      "image_sha256": "08e21ca1403b0c78aec946419f61887a4a99ef9b0a96cfbc2836295e04673b9f",
+      "voxel_sha256": "01d6594317d6c5d54a3e50f003bbff55243643c71a3c94236d61deb5092b3655"
+    },
+    {
+      "id": "shape_003299",
+      "image_sha256": "393bddb5aca82f1be044ffbb4160d657e687ebc4c5290210dc0812a8ac92a16c",
+      "voxel_sha256": "9096e170ef01630f42d41e1d84d9a04a28c9ef964829caf7f21cfb3611b564f4"
+    },
+    {
+      "id": "shape_002910",
+      "image_sha256": "66322ca6f30e953242333da3ac1e0db2765ee14d8cbe0098ed0910d81cabe5f1",
+      "voxel_sha256": "5199efd5352ca8858de4ba43698aaaae3081d3687b485ad4ee4532db090749e4"
+    },
+    {
+      "id": "shape_001924",
+      "image_sha256": "68e210eccf76b5b2e20a29797304ffee5efa7036b256563ffa5c45a166732d61",
+      "voxel_sha256": "57d37f7fe01fd1b79081d23b27e96f2d5e8764afb0cf1dfdccf393f7abfc3e68"
+    },
+    {
+      "id": "shape_001460",
+      "image_sha256": "14f08cfded235ada3be89f5d83de69ac35893a379db8590e4fa49d4b6442f616",
+      "voxel_sha256": "a50f40b3718e55d93a0fcf0cdeee3f881b891c4cdb2c32dc9898f3f866727b4c"
+    },
+    {
+      "id": "shape_001498",
+      "image_sha256": "f49672120083208dd98c451d955a009085bee1dd360fa9095d3b65a425a92df9",
+      "voxel_sha256": "91923f7cfa06d5059fb775a6f57af577d6168939a6956a4e012f10664a45eaef"
+    },
+    {
+      "id": "shape_002073",
+      "image_sha256": "0a959462d345f35ecebb695f6250732fc856df0446121d003c6e4a1d7e52e5f5",
+      "voxel_sha256": "78e14d3228e813ece80500512881d3796afb59538dc752a1b37f45d68ae947d6"
+    },
+    {
+      "id": "shape_001312",
+      "image_sha256": "660c4807870b3ec73218fe9121545277d14eae3a9dba5225a5cb8765e9289a4a",
+      "voxel_sha256": "eba9f902bb05e5c6c4ebf6f44f8c465ae8e87f09dc822af3399ed99824d3d9e9"
+    },
+    {
+      "id": "shape_000738",
+      "image_sha256": "8bb7461712d964a0aa87160f5aba9e7cd01a22c131e457ca103471de3ffcc55b",
+      "voxel_sha256": "059cde251c2883341c916a7a5fd1005e4da79fa778b29144f1d8fba034afafb1"
+    },
+    {
+      "id": "shape_001040",
+      "image_sha256": "e93facb1828947759d6511d78a2470a776ea7657b8ed1863f5cbf5b2bd2496ea",
+      "voxel_sha256": "43d48aa57eb7e916108a34582a8390120a245ae9ffb72b3a861cd692f2c758a2"
+    },
+    {
+      "id": "shape_000050",
+      "image_sha256": "37dff904913a78233829f2fe7591ef6a62cdce5803f96f36190e7ea79b68c1d3",
+      "voxel_sha256": "258caa43fd9bc65ef967e3f75883019442518868e82953b0d244cbc483a8e878"
+    },
+    {
+      "id": "shape_000497",
+      "image_sha256": "e0b6e2b4fe97f89f525f216429d2c766f3a20c22f1cf91478719114a5e53648f",
+      "voxel_sha256": "e4bc53ac56cf52f583a5ec1a5c539715a6b2a845442bfbae6eaa078369ebf558"
+    },
+    {
+      "id": "shape_002160",
+      "image_sha256": "12539744b9bf36af340e2dfa7cdd6b9ec003835e006c72ce516ebc570290245e",
+      "voxel_sha256": "a79df7ef83321fdd10bae0b3b85aaa42ffd88bdb474a42f9ab9d773bf493f859"
+    },
+    {
+      "id": "shape_003023",
+      "image_sha256": "4fcf7ba4a31bf71d33a03f6946a1b942c96746617d519a940a33f85de64fdf83",
+      "voxel_sha256": "006e0914c10b737eff403ed0122b20b3570db846773b0ae8a98d5d6f8d45749c"
+    },
+    {
+      "id": "shape_001248",
+      "image_sha256": "f9fa1f97253f062a2e7adc269efc6c31af285d54ecedd9845a36c09fe8cb086b",
+      "voxel_sha256": "c86d78ea0947d5747109ab314e82ee4c50283a0f202ab77fcd8abceeeb5464ef"
+    },
+    {
+      "id": "shape_002076",
+      "image_sha256": "c0e520145b21527937b241735bfb19fe66553cf45c86464420ea8e19042bcf1a",
+      "voxel_sha256": "860d4e348eb1475b638be003b4a0254610a52bce28e40eae43a07dd10342f071"
+    },
+    {
+      "id": "shape_002391",
+      "image_sha256": "738ececae4cbfe06b2b75bad06e1e938692fa81b2cfabe7aaa9fbc3e30419161",
+      "voxel_sha256": "ffbd387bcbb446d7c38821fb809ac29da03f3283fefd0c7bb3838248822b0042"
+    },
+    {
+      "id": "shape_000158",
+      "image_sha256": "f53a9bff74abd1e17c685eba03959b68836bd7d188042db2f80df5628b62b519",
+      "voxel_sha256": "2e77000ed8ca3c6fc881b425673810429b4847d4f7ffb5157b3b910aaf51f07a"
+    },
+    {
+      "id": "shape_000476",
+      "image_sha256": "4012aad776c3d87b1bd756244058bb6b95bde48baca57a2c33d884e396e29479",
+      "voxel_sha256": "8d954e8ce20d5085317960fbc92bef0ee248d4a250ab4d4e26954616342b74d6"
+    },
+    {
+      "id": "shape_001988",
+      "image_sha256": "bd053628f794f9740feda0a857822c6d22b093381b602674d8600d3a31ee4c54",
+      "voxel_sha256": "a2e1e75e716424ac9d31bbed4a9da928957376aa5ba5aac034b9b17a05b406ea"
+    },
+    {
+      "id": "shape_000178",
+      "image_sha256": "c205c5a2c6c937174950ee8d73e20f793a255f705a2a0bb3444d517f2960c513",
+      "voxel_sha256": "d7aaa3cb7b074d7450b81942877a87132155c7d0a3abe1ff2669d687a4865290"
+    },
+    {
+      "id": "shape_000404",
+      "image_sha256": "6881ebf5931bbc8195eb0bcecde6e96c0bbb81b89545431f951e20fb68843273",
+      "voxel_sha256": "bdeb7309e82732ac774b601c959376585fe68bba798fc1c09d8d733bd8444481"
+    },
+    {
+      "id": "shape_002354",
+      "image_sha256": "80864687227ddb5b97ff9fa3c0def6407d8125d7897108e60a42342b279fc2f4",
+      "voxel_sha256": "7b49ee76140260a46037ad7f1a81214b445c9577686dcc57d2f611890828ee55"
+    },
+    {
+      "id": "shape_002506",
+      "image_sha256": "3517d5ea000bcd2d38651c94de1939dcb1cc2f653a0ebdd12e9fe54e1c53f8bd",
+      "voxel_sha256": "c96297417a1f17551a2c446a7f55ee2f1ceb09ab21570c9c6fcd3a02a38f9138"
+    },
+    {
+      "id": "shape_002677",
+      "image_sha256": "fe3fd7996310315b448ec93ccbae692833d23cf795ee3d058efc0d43ce10292b",
+      "voxel_sha256": "5aa421ca26ced6f276932a9024b4809639eccc820c4e3c26397d58ac438fcf97"
+    },
+    {
+      "id": "shape_000947",
+      "image_sha256": "c56723202d8ecd1a819b6ad02122564b9b7f98ff0d62a5a73d9b67e8cf25126a",
+      "voxel_sha256": "a7fa19f9cec6a994a0026af76ff3645591d24734528dd0b84913f8424e9f3f04"
+    },
+    {
+      "id": "shape_001436",
+      "image_sha256": "8348f4a1cffb2ba3dbe8cfb36b0074cb17cd9c92310f8e9cdcc6bc250ce641a1",
+      "voxel_sha256": "3d0083610ac48659b8ac45972eecca04e73f9d21ecb57b8b160f6c145561b8d8"
+    },
+    {
+      "id": "shape_001318",
+      "image_sha256": "72bf65bffe6073b898856624bedfd093821f510aacd33109c279217452c4a646",
+      "voxel_sha256": "cdd9980d2c444d04a8ca54a9957ac89ec7b2f50f185231743ed143ea7b1e0395"
+    },
+    {
+      "id": "shape_000529",
+      "image_sha256": "ca566ddc6f18f8c31231841d170c7fc6964612f4cd79dc5424333fdc581b9078",
+      "voxel_sha256": "216b55d9ce2cf74bd26505e85fabbaedf730ab3a753ad3977615011b90488a01"
+    },
+    {
+      "id": "shape_000748",
+      "image_sha256": "4251994a735e1b7fb29be3c7c5dbb21502a8cb48db941f8e71316db91a13abc4",
+      "voxel_sha256": "c86d78ea0947d5747109ab314e82ee4c50283a0f202ab77fcd8abceeeb5464ef"
+    },
+    {
+      "id": "shape_000242",
+      "image_sha256": "189ebed2277547f235efe61cf8145f084ebb5fc25c08bb2df2382954ef46a3bf",
+      "voxel_sha256": "100146eb5909d4e5a6c9415178dccd562a8814bda6acfb46b3ace54b8d7e4ff6"
+    },
+    {
+      "id": "shape_001985",
+      "image_sha256": "a6b6b51eee86c8845dacc73f165be836240f532975b257c51237e904b76e883c",
+      "voxel_sha256": "0a0fe910b61dd626f8477a11443b5461358c64a0c2e679a688cb7ba3007f0f86"
+    },
+    {
+      "id": "shape_002680",
+      "image_sha256": "66e998adc47febf9200d48df0463f1ae360370d5899dfb0ae766a3a00fc229b3",
+      "voxel_sha256": "d0de381e5e701c3b014044596f1992526edad36e1a47a0fc45ed18e26efcf082"
+    },
+    {
+      "id": "shape_002242",
+      "image_sha256": "f2ef755738299049c5147dc56f7bd652fb3e0d06bfd84d4918fd04bd91f81c31",
+      "voxel_sha256": "c8d465968440d93d6b326d9535f0ac7cc57c2b8e38b89072436e598779aecb8d"
+    },
+    {
+      "id": "shape_003285",
+      "image_sha256": "f72d1a50faec126c0257b9a0fbadbaef9a5f7ffad134f460e36bf01f0517b7ca",
+      "voxel_sha256": "ccdaae8a378316ed7e24cea1f0e7166f53a130bbd44c6bf66c3b3f3af7081052"
+    },
+    {
+      "id": "shape_001748",
+      "image_sha256": "1d67196ccf18fb32a661d609abfb3f2850edc6d9a3276ed995a9dd267a2d6df3",
+      "voxel_sha256": "c86d78ea0947d5747109ab314e82ee4c50283a0f202ab77fcd8abceeeb5464ef"
+    },
+    {
+      "id": "shape_001208",
+      "image_sha256": "815c77dcced7ef477a0b19ff5e3b2b6c7570e3e7eb7eceefd3ec2c946fa1e6ff",
+      "voxel_sha256": "e3a4103c12ab0bb1b93c7ed9d3447b8d82c41b10ac9229282d553e0d3ece2c39"
+    },
+    {
+      "id": "shape_002770",
+      "image_sha256": "75ee2a4d877578f78aa1a389710a83e81d778ee529a23ca2d8272cff8495f02f",
+      "voxel_sha256": "968351f5420369bc44b70e4f9a397bfe76fbf6cdcd480f4325cdaa836f34765b"
+    },
+    {
+      "id": "shape_000332",
+      "image_sha256": "b166ae9da86a3743f85f8c28e0657f5cdf1fa0f82b2db52180c1c1e94d7a7d16",
+      "voxel_sha256": "b0d82a0ca792f3465fa7b95ab2861483f8fb480c8e96d6e82d46dc8332bd1230"
+    },
+    {
+      "id": "shape_001503",
+      "image_sha256": "eb1e5c9f58020acf3fe6d8465c4b1a3b9e6b59ef5b4d377cfd2b72e90c5f5c7d",
+      "voxel_sha256": "f53c50375a049388d4c6a887151d56aa42f7e01f75e5e226b46a6dc10745829c"
+    },
+    {
+      "id": "shape_002139",
+      "image_sha256": "ae92187428400d1b2a2bfc42b64e9991877ccf0d784dff59491dd45fe4805f35",
+      "voxel_sha256": "cd40f284237917982a1b6106bba559a1b8ec2d61bc2768fdb544f373d7dbdd8b"
+    },
+    {
+      "id": "shape_001961",
+      "image_sha256": "83bcd791a5ada409a3121b184b6401f0b4813c7d7d416a2c63e24299f76b599f",
+      "voxel_sha256": "bfbae04bdf0cc7c28473ef2eb7fa0920bac2637a510dac0e08c0bf9b0cdfade5"
+    },
+    {
+      "id": "shape_002610",
+      "image_sha256": "87c6c3be3ca9d930d12252394e73c89300a27b8b4274153c2e667bd83ee48f78",
+      "voxel_sha256": "b7c58d4fb6241e63e4eedb233f869b518450edad14d1439639d0c1cae11b6820"
+    },
+    {
+      "id": "shape_000223",
+      "image_sha256": "7e6e4bb3de63dd5babad27a0e82a161bdd0653d007dfb6947899493f731815ca",
+      "voxel_sha256": "063ef4274c35bc5093101b2d333a65dec348a4e459dde2a3dbad9f50ec894500"
+    },
+    {
+      "id": "shape_001511",
+      "image_sha256": "19e8d16161940a0bf8264aaafffd7d09469452be890247befae44637ab6dd4e2",
+      "voxel_sha256": "579e89f9c9cf06c242fe457e1044f3fa6b128c3aa92687a589daf713cab7baf9"
+    },
+    {
+      "id": "shape_002257",
+      "image_sha256": "c2442cc7085f34e4c6abdf504cce394ca5ef822748f36282498a35cd99c16dcb",
+      "voxel_sha256": "7a39a4cd62f1aad83af67589b0118daa0f8deaea0ea214398e3928945380083b"
+    },
+    {
+      "id": "shape_000771",
+      "image_sha256": "869c31ed46276dd00e6dc2a2cc87e442cb85bf5d058e0ff7bb6b13d15f0c1dfc",
+      "voxel_sha256": "9a50447b85fc37e78392b518658fee29880d833820cf0ac4552e02037fdc0ae2"
+    },
+    {
+      "id": "shape_000498",
+      "image_sha256": "aab014829c764f0b62694f3cc80793c48fd174919bdd25e78f42f6ed6b72f09c",
+      "voxel_sha256": "91923f7cfa06d5059fb775a6f57af577d6168939a6956a4e012f10664a45eaef"
+    },
+    {
+      "id": "shape_000080",
+      "image_sha256": "1526c3f2bb7c088a84a47fed9a3663980e645f48d53c1668ac9bd59737f149c2",
+      "voxel_sha256": "204310a093be844643ce3955a6ef4a875459ea7060baf1b4b10c6209c59b6432"
+    },
+    {
+      "id": "shape_001730",
+      "image_sha256": "d33fa91b42e5a7c25292917dd138a9d5dbcf9d3fe56bf1aeeced1d7bbacae230",
+      "voxel_sha256": "62c35cb9de9cccff5c099680acbf3ba127a558a22e1dc9f6f376815f1a0b4547"
+    },
+    {
+      "id": "shape_003253",
+      "image_sha256": "afd51cd2b549c0b37c4026b3f6ba71f03bb2fa78fa394b98fe495b889fd31af2",
+      "voxel_sha256": "7862be32d714cc32f14b1fd8b359eb023b8ee74080665e3da3b0f64fbc73513e"
+    },
+    {
+      "id": "shape_003033",
+      "image_sha256": "f86f018055f0afe3fd77f40a0ae8f825182707452f9e67d8d185cad05a89a4b3",
+      "voxel_sha256": "f7efc9c33463301bdef5120c45c85750791c2696b823d1f0302664dc06e2a46e"
+    },
+    {
+      "id": "shape_000723",
+      "image_sha256": "07673d9ea339b48b4951ffbdd652aee9faf94737018c3a52445a9fc0e24facc1",
+      "voxel_sha256": "08de1f96b2118cdb848d7c48a831ef3ae0b3d23952369f9910af760eb1ef186f"
+    },
+    {
+      "id": "shape_001135",
+      "image_sha256": "f2b1ad32a712858a3cc3b4daddcc084335c4bc8d9f0fc20060a59ecd348a7176",
+      "voxel_sha256": "b33b8e912f6c6118fc9b77284165be0f1517e4471e76de05e836efde9b890c62"
+    },
+    {
+      "id": "shape_002477",
+      "image_sha256": "ed1931356cc02abeaf062ceb35ddefd0981a86177d1534c5bddaa73dfc3b37c3",
+      "voxel_sha256": "1577def9588846335ffb0fac9de3dbdcb7a30632e35003e6a43bf91d154a9f5e"
+    },
+    {
+      "id": "shape_001774",
+      "image_sha256": "ac343d95b8063ec9c0eedb8efa2381ccd2048c0bd6f6f4e73c6dc0f2cf1f0cfc",
+      "voxel_sha256": "7bbe841f71bcd8b53f3b1a81c0416aa201fab6549a1576d597c76f785cb9f257"
+    },
+    {
+      "id": "shape_003149",
+      "image_sha256": "8f13ea3e77fe4487ca2b68c84dd858905398076127884b060829aae58e301308",
+      "voxel_sha256": "31e72720f4a71ad7437812280c94e564c686e4eff7ffad8b395de4712175d571"
+    },
+    {
+      "id": "shape_002403",
+      "image_sha256": "e525ed57bbc9cc09e50d81d1f717d45afbde5d92a3b802b1f0da45e819d2ff3f",
+      "voxel_sha256": "5fba7003cce4f32a567e002510434739177daa2e7e55e45feecd045545f2d64e"
+    },
+    {
+      "id": "shape_001129",
+      "image_sha256": "ccaea532cd11819c7e47f55db08d6e5c711cc6b156435ebe8a4a482a43e0681b",
+      "voxel_sha256": "0bb52ff7177b77357e9dca307f176223e24087157122a961b1729c403bf8796c"
+    },
+    {
+      "id": "shape_001401",
+      "image_sha256": "ef16a2c199c0e3bed08e3da52e1f9b5fa8ca58992acb5357bc3b6a892ca1cb14",
+      "voxel_sha256": "a709b195b1be495e10167dc2cd9f994102208efa144b2868125baa709e38049a"
+    },
+    {
+      "id": "shape_001628",
+      "image_sha256": "921dba53ba907e2e32479ff568940c09520af8337304952279ba9fc773d49c81",
+      "voxel_sha256": "98cd82bc4e47fc5b141b9d6b4498f045cd74abb822d16ff4003a2c570839adf5"
+    },
+    {
+      "id": "shape_001459",
+      "image_sha256": "acb8e40e101c69acbc6411ad56c254c24a95d2b755fc2acf424f43cf189b943b",
+      "voxel_sha256": "01a1f35224de70bb06569a764a5d20e89a2b2c3fe0bbb3a204ba307b9cef5c26"
+    },
+    {
+      "id": "shape_001693",
+      "image_sha256": "f90beadd4fee825982c70b83827a31b684a5e2f907ed626a6b7f6f19886add4d",
+      "voxel_sha256": "608d9758e5fe14826604f460a93ed734d1a849e0fd2f5f6be1a577e17773b44d"
+    },
+    {
+      "id": "shape_001850",
+      "image_sha256": "14caab619c5779936500507fa8d2ac54ec1f604d0d17cf243d14937e555f55db",
+      "voxel_sha256": "b4bf4a607af1d5c5b67240fc4a426cb3989a3d7178cefe73397d3159c9522a49"
+    },
+    {
+      "id": "shape_001864",
+      "image_sha256": "360289903dfff18b9ca17e261e58112e4b80f5a64ec103adddf866f3f3049240",
+      "voxel_sha256": "e5639f2e2fa2947347287033ff3274c679bcff4dcd060809e5ffbe0fa6f4758a"
+    },
+    {
+      "id": "shape_001284",
+      "image_sha256": "a2ce302d9a6e6c78ebd73db744ae9fe0762216139d251d29a72c9c1e63df799e",
+      "voxel_sha256": "6aff7a7fcb0cd8356c14acce655eaeda579be07d50cc85e70dfd7190c4ee7fb4"
+    },
+    {
+      "id": "shape_001675",
+      "image_sha256": "e07547d03a1d8567e0b5a39c920181e5e398e62b0935a7a932327a35cb40bc70",
+      "voxel_sha256": "ab1c2678c32fae61337762473669626fc9c5ee7c067caaad40d1d7f01888ffb1"
+    },
+    {
+      "id": "shape_003104",
+      "image_sha256": "6546596eaa51d22d0bb1de459aff22ac222c73c69b13f6bb8b47b296fa1eb623",
+      "voxel_sha256": "966759c44dbe97e6d835e56b5225fef302168cf570efd2122d1f8780b37ee42c"
+    },
+    {
+      "id": "shape_003189",
+      "image_sha256": "bf974a04d9c560d8f37e37a97f972e278f72771e6b5cb4b2d3c74a7e94c431da",
+      "voxel_sha256": "3640f323fa4efcf1609145b5f1e075af3ffd34d89c0f60ac66e5ff02f63ef8c7"
+    },
+    {
+      "id": "shape_001217",
+      "image_sha256": "72dae9db4428fc4fec107cbafdd13a94d770bfb8a7107c3c930e2c91326990a4",
+      "voxel_sha256": "0ed545d6845505c143fced631a6ed972ae1b843e70e1573e10e4d9935e7e23d9"
+    },
+    {
+      "id": "shape_001495",
+      "image_sha256": "662f4866d295f6149d4491766383082b079b68b330bcb0dcd9a6689ba566a075",
+      "voxel_sha256": "3a1bc2bd90e3089a9fa2dcf58501db444965a1f951e5273ce1f6bde0d120afe4"
+    },
+    {
+      "id": "shape_002733",
+      "image_sha256": "1b6817c31b4a2f7407bb5103189ff50090015cc05450cb79bd23711ccc28bf2a",
+      "voxel_sha256": "65951b32ec91219b9577ec85c64ac6e0c869eebb1030936bf879daae38a81d40"
+    },
+    {
+      "id": "shape_003282",
+      "image_sha256": "5417bf5158833e30671be5820257e498eaa23810f53075eb34afddee0387e857",
+      "voxel_sha256": "d766931de4cd1bc22f24e8cc23ebfcd2d50089825efa9823ea91a6f3d2517469"
+    },
+    {
+      "id": "shape_002840",
+      "image_sha256": "d731ba0f0bc5c4c5663c7fea2628528316d8ebba7819f4112672f0c936af9343",
+      "voxel_sha256": "60b8a4abae71c23d50882950cb1e89aa9983e7972143a63548331cb2ba53958b"
+    },
+    {
+      "id": "shape_002752",
+      "image_sha256": "0205b9e39189ad152095eda6e8286be28ab3412c72c5b61a0d1119a97eec7ec6",
+      "voxel_sha256": "622efb5daa180c5ca94a55e58d0d5ff6d2d85fe0a83baa05a74ec0121c7e7c07"
+    },
+    {
+      "id": "shape_001290",
+      "image_sha256": "55c75d60111ac6f1defb687a73a0da91182f1f94db39502e26c0a0e00eef2882",
+      "voxel_sha256": "c43e559a2d5e54cc53e910f10fdb7190456ab578dfa8f21244b8317a5a04ff90"
+    },
+    {
+      "id": "shape_001455",
+      "image_sha256": "050036b7989318c651d184e04ec2c99e420a8b8e35a59177d50d9b11ca4d6429",
+      "voxel_sha256": "c64effc9ed6002a940fddcdf53a70f20d1653ba0201583bf40517901e906a65c"
+    },
+    {
+      "id": "shape_002783",
+      "image_sha256": "f915959cda539f5edc5d9a17c1962030a7012ca8ecd7bb4cce765ab02fb8423d",
+      "voxel_sha256": "96ace036cd437d6e880079599bfe74c0c2db49329bfe21bc2f04371fb143e293"
+    },
+    {
+      "id": "shape_001812",
+      "image_sha256": "942fba07bca9e8a9e331e907fd57662b4310f4aab7d30886f3f82008445d7edc",
+      "voxel_sha256": "76b621000f7eb45967c9f52d008c4df1b92e3e98a5340fadfefd59c57f2ed957"
+    },
+    {
+      "id": "shape_002786",
+      "image_sha256": "c066f3f613a98fd5c8b469287b686bea75542e2ab998f63facf98220f91f2767",
+      "voxel_sha256": "fc5ff6d79b0383c9a7733dbf7b3556130789483bc18345bb5d5efc68c2ce59d2"
+    },
+    {
+      "id": "shape_002135",
+      "image_sha256": "69450f5de54c6bc2ca24956eae95ee68175472dc3ce54bd0cb0ff27c6b5175c2",
+      "voxel_sha256": "4a0368dd3ab6402e4a132f52d995c6b7d79dd5fc65853e03bbd3fa90d2f86933"
+    },
+    {
+      "id": "shape_002212",
+      "image_sha256": "499d736a6d87731fa06b1ba25b0af9eebd56f698ae065cb4ba0cf106acb41a67",
+      "voxel_sha256": "d3eea1096ea38a9b88e0e920e622a2b1b8a46805c2438bd127391c5f605e3aff"
+    },
+    {
+      "id": "shape_000625",
+      "image_sha256": "4430c0e3d849b7f66f7a2a8aac6a6da06cf0e8ae0e5e7e05b09ac558307f3270",
+      "voxel_sha256": "31b214de40d8eeba8022ea2c4a5fb9220c832f4a5b85e2a52ae2a4ffa89ee113"
+    },
+    {
+      "id": "shape_003218",
+      "image_sha256": "ca7ac59ec8703c2bb9ff2212dc732aaeb4bdb3bc6cb537c66d71b4647a663611",
+      "voxel_sha256": "a0e0660de62168dc9a2c9704309b8f8796c5e34e7c6100e76bb0d4c000870622"
+    },
+    {
+      "id": "shape_003050",
+      "image_sha256": "da13e3d13107da53e00b17041bee3b1bd02c7e220425e7ab695dc7e50d92173d",
+      "voxel_sha256": "db2456cfaefa1d8237d30f3964a5341bb99787ae8dc46b71658de981fdf9c261"
+    },
+    {
+      "id": "shape_001636",
+      "image_sha256": "f5bad1b03746b957555f70966cd6631fac7e87f66b7b9d292516b3a1500aa046",
+      "voxel_sha256": "2c476a82276c4a567ec517b072120f6479702221d6561e391ff520fef6359eda"
+    },
+    {
+      "id": "shape_000175",
+      "image_sha256": "909de77910ee5e245d1f0631a8da84289fa60895cf7b28bde0649517780444ed",
+      "voxel_sha256": "03ec1fce4c8149fcee921f5371b314fe8d548baac5c9ed2e514fa4c38bb119e5"
+    },
+    {
+      "id": "shape_001306",
+      "image_sha256": "173d8cc5f2bd6be758ea2474fdad6aeccbddb2b00164bf32d49fb329f2068081",
+      "voxel_sha256": "669599b8074278c10bc658dfd887e6102e93f8fdc7b5b2f356320717f5abe0c7"
+    },
+    {
+      "id": "shape_000100",
+      "image_sha256": "3c01dc85a1bae0c0e9d55e211a22c7206c4963ed6611eb888db3e09e6e72b67d",
+      "voxel_sha256": "f68e3132982e3e8083918c76b166783c8fae36eed7b25d67b97d69a3e3081a8c"
+    },
+    {
+      "id": "shape_002505",
+      "image_sha256": "ad19e45d56d0520033084967214d2e44899cbf2cb546a0015e757149b2179b74",
+      "voxel_sha256": "66c61efb021a02ec59c87114b4903e00e56db9d01d8abd42ca2751438b8ac07f"
+    },
+    {
+      "id": "shape_002271",
+      "image_sha256": "351b6e9b9545a3e939af0c499048ac6863dbefd816592cb8fe56a1aa70e83605",
+      "voxel_sha256": "0081e06701b2788cb345ce8ec2ad842320276f009e30b88fe41adbede76f6ae8"
+    },
+    {
+      "id": "shape_000289",
+      "image_sha256": "82392bbfb164e92a90f367e286b5421a96fdd128ef3988d8b60d0099108969df",
+      "voxel_sha256": "9a9c4e575685aeed97c4ac302bf5733442e8319e9265a77533ca651c4fa7d84c"
+    },
+    {
+      "id": "shape_003273",
+      "image_sha256": "9ffa27b9b58117befcd669f9f8fe33b23c182d9a2b1f43ea79a1905576f33cb0",
+      "voxel_sha256": "c67f78bc3560e6b14452b0e5f2b72387c3e43429bd5d13104cbc06878d92ad8d"
+    },
+    {
+      "id": "shape_002826",
+      "image_sha256": "4efa8e1f548a7481612e4a9f1d9f32c83e1bb3186fe70228ddce0337258eb1ce",
+      "voxel_sha256": "8b581e873d6462d6ffd96baebef104a9e7fed8100ae4f5023bc218ee24f811ad"
+    },
+    {
+      "id": "shape_002065",
+      "image_sha256": "c7059d106b360da2e9df3549b8e9b8b5d8cd88430603648e2731a59e448636ed",
+      "voxel_sha256": "69b8fc057c66f59d4255570ae301e13253aafdb66ed59829e15457ed9add38e5"
+    },
+    {
+      "id": "shape_002634",
+      "image_sha256": "7ebd678fbe7757882a1613688a02a439d88c0d6ff65914e355779aa092f24718",
+      "voxel_sha256": "8c2d73ac9bdff88ecac88b9060624ce731068bdc4e6206b30fa4d93b11b69a85"
+    },
+    {
+      "id": "shape_002794",
+      "image_sha256": "70a8858c03e0b4866dde0dea229952aa7a4a07e790abf8d60bd15699c68ca8ac",
+      "voxel_sha256": "0fae2288e744b880a18c60d541a9a10d1df332c8b8bf228215f11451f0a391a5"
+    },
+    {
+      "id": "shape_000395",
+      "image_sha256": "041231204c215779c705220c4ace303823e4f4615b7992103a0f4047228c4ad8",
+      "voxel_sha256": "24570dac3e79965cd68d0f28bed66540855c3d66aee1db238b8ccc53983c0771"
+    },
+    {
+      "id": "shape_000452",
+      "image_sha256": "2083ff2242a7a8537604cf9b6f60e58af50106290bba2272a3afd0080ef3c1bb",
+      "voxel_sha256": "52703034470602255e2420a00edec569194ccd14bceeb9555a5f1281e6d0b1e9"
+    },
+    {
+      "id": "shape_001203",
+      "image_sha256": "f7d93c5b293d5f358cc9826348ef89c5681c133bac9c1a43e239e4c27a11f66b",
+      "voxel_sha256": "612e137cc20de954ee228423b009939404301efd1ba7c0ed31b4385b5ff46e08"
+    },
+    {
+      "id": "shape_002469",
+      "image_sha256": "e82097da1e1bdaadc2c6ed772b0ec74f578992ff63021fb82b724944164230f4",
+      "voxel_sha256": "de376943d51111c0ddaff0dd804a87f9cda3d3ebc9148f25228668dd2b84680d"
+    },
+    {
+      "id": "shape_001597",
+      "image_sha256": "f8b068cd65e8526de9e21930cfee968f44d9c829f8bcdddd657eeab2c8351a9f",
+      "voxel_sha256": "4d30ef36555a02201a39600936058ab98697664466774c28e97b4233d3aeeb6c"
+    },
+    {
+      "id": "shape_002716",
+      "image_sha256": "3fc00b66a07d467a79951a016263326d8dd50d27bcd53aa9fd5a3ac3f5380070",
+      "voxel_sha256": "9e07d816401e0a4cd85f68ff7c5a73114fd9e7344ea074366b6aa8c55753d60e"
+    },
+    {
+      "id": "shape_001441",
+      "image_sha256": "f9ed8b35a3f1f6751be82c41c21c5ff88df757dcf4cc5cb59816cbcb1149b220",
+      "voxel_sha256": "e20222a392728d85b64680b8c6f87a742a57e44980a85b3671cb4d577338885a"
+    },
+    {
+      "id": "shape_000214",
+      "image_sha256": "42cc737ef26bb0124259b4637a3a3df5d9c4c92391783590c0eac82d1ed991d6",
+      "voxel_sha256": "d820f617a2767b063fe0e851831c27fb75e14b3822f39033df4ebc5175afaecd"
+    },
+    {
+      "id": "shape_002983",
+      "image_sha256": "c1db67e3db767aac9e1b7c7bd1bcefb30210e7f09b307d2156f4ee3cdd27d417",
+      "voxel_sha256": "857d34b609e818b951ea51dff61d84f2f5932c0db7cabc837e215f4eb309647c"
+    },
+    {
+      "id": "shape_001814",
+      "image_sha256": "51e39edc6d1242999a9ea1de1735b3c4cc21a893df52e6244652cad24e4c52d8",
+      "voxel_sha256": "cb089e9d0cd60637565e893b38692337c8a99d1e5f7505793855327002fad351"
+    },
+    {
+      "id": "shape_001627",
+      "image_sha256": "3010db8e9f231b6063bbb68f54fee4be48fa87509229a14a6936896d574c4607",
+      "voxel_sha256": "1345e8859637e8bb245b987bd4b46db4d052ac347687184da0e90eee4e140c6f"
+    },
+    {
+      "id": "shape_000701",
+      "image_sha256": "a1b39ea5ea8e8cf632f0848cc991378e1c4804f13a92073bbaf9dbec8d9ab61e",
+      "voxel_sha256": "0ad0849bc233b05378fe64e3497cb604e0c6f8836d0ed45558c0e533fd37592d"
+    },
+    {
+      "id": "shape_002095",
+      "image_sha256": "f656d78118cf056531f469f58e7230f1caacfe616ed98d5b50ba1fba83f1a728",
+      "voxel_sha256": "80b509d5fb6f7faecb2ac39ac53625399999a1e2b977b25e248ff95d4e22fa80"
+    },
+    {
+      "id": "shape_000454",
+      "image_sha256": "8957267a9695207c5e939fee62e5f8474139815368a2fe6dadf49d258e8c49da",
+      "voxel_sha256": "ccff4bc25fcf2a985c76680f220e310c97d4b2434bbcf43bbf356918892f41c8"
+    },
+    {
+      "id": "shape_002746",
+      "image_sha256": "8c187b89d1e7719593080029751ba403172450ca7c6f89782a7bd5f8da773e3a",
+      "voxel_sha256": "97a94591b6a6a2098510e71a4bfacb1cde382d68550a3db2a83e6f2a067565a9"
+    },
+    {
+      "id": "shape_000941",
+      "image_sha256": "69d8ffe9659b181e553d58b34c6903b6e37e3924497f671c7624fa0210299a02",
+      "voxel_sha256": "e20222a392728d85b64680b8c6f87a742a57e44980a85b3671cb4d577338885a"
+    },
+    {
+      "id": "shape_002547",
+      "image_sha256": "71d6d052971afe5eb92b053dd4c6d53dd8a0a66cb3ab38bf9c9687028d182900",
+      "voxel_sha256": "a9e3264ae1cc63344806de4cd04ceef57026cfba48e4b8b6bb7eb5c62deea718"
+    },
+    {
+      "id": "shape_002034",
+      "image_sha256": "bf90e4cd8139d45ef0d6e02c0f2a409df29195eeae4e25fb768c86a71090f93a",
+      "voxel_sha256": "8880c73b4e366db206bff3cfb1c373b8bd861eb27d479cec9b54c19c90048fb9"
+    },
+    {
+      "id": "shape_002542",
+      "image_sha256": "fb5ffb33d0088cfdb2fda5baaf538ab5a4c0230320abf5364dfaa2a9968f9205",
+      "voxel_sha256": "3e3a6449fea419d901c0c8329d841dec7f6fb0622434d93a657944eb38b279e0"
+    },
+    {
+      "id": "shape_003106",
+      "image_sha256": "2dc559642b1b8324d86f52be32adb8a2fce063de9b9cb02ec6877dbf632a5f56",
+      "voxel_sha256": "37f75f25b82dddc01b36c02b15a062c3ef73a57517f686c1993946a897526db5"
+    },
+    {
+      "id": "shape_003113",
+      "image_sha256": "cc834a458bf4a5a5cb35f499aa7281d96ea2feed1b4a166432a91efc6a6690ba",
+      "voxel_sha256": "62aeebaa9b008c8e51f4844d4474bcdd9221c1c9481513a800ebc6e6f0dd67bf"
+    },
+    {
+      "id": "shape_000793",
+      "image_sha256": "e53761926b4056052920ac84c8fb45c90eaa2778987f5b2deff46a4e3c1e72be",
+      "voxel_sha256": "2787f334b83f481ae7ce893cc9bef74885fc62f03e94b3d0040af4db07d9eace"
+    },
+    {
+      "id": "shape_001707",
+      "image_sha256": "b23b9f0116cfd5ef64cf55db35ffd0c54dbb149bf4781e5b416fe6c18f198b4f",
+      "voxel_sha256": "9e78f1e25be971cad9f300ba68a28e8b6bfbae18e4d3ad6e95d49169cc4227ec"
+    },
+    {
+      "id": "shape_001904",
+      "image_sha256": "e7fa156a72a17ab72e1e343d5e9357e63c885e8224c90e41d1bdb3d8b6b184e2",
+      "voxel_sha256": "df85b692ed51bd8d6f0b1316494ab5105e01146c58ebafbcdbe8573dbbac9bfc"
+    },
+    {
+      "id": "shape_002979",
+      "image_sha256": "aa5805798d68b3bdfb0c18d1dec6342ac49edd787d3283da57c33db8dfd9dc4f",
+      "voxel_sha256": "eb0f3bb2cf9313d6369c77a7900a0c66b75994d6e2dea99a8588531e59b89cef"
+    },
+    {
+      "id": "shape_002039",
+      "image_sha256": "da5682f8f757d43cb12a2fed3c7b105c1393f22900b9c83d5789f7c891767ef0",
+      "voxel_sha256": "0c46bb6ba8cdd6cc328744f6a624bb0390326d9c33a413b450d481b65515d5f1"
+    },
+    {
+      "id": "shape_000592",
+      "image_sha256": "ab07d79847e77160917b998513fbbfac109a6c0ba040be81b60056b0ebe26335",
+      "voxel_sha256": "408fffe2a48447cf1d06dd2a577fbb866245cdb7e7883563f3dd82df2d73d7c3"
+    },
+    {
+      "id": "shape_000047",
+      "image_sha256": "e940fbf6174470c434a4e76ac025d01767135720a7306a6bd8ffdad0b9357bd8",
+      "voxel_sha256": "41fd493acb9d9f646f2f56a43a724a68b37a84333c0ed8581d34792b520984f0"
+    },
+    {
+      "id": "shape_001624",
+      "image_sha256": "1951db9470fb855b283f56a9b216f8e7caf4ed1b506947e08d4721ce87da33e8",
+      "voxel_sha256": "31666933076581785b97fafe2d66126cbab8deb6da6e72950b3cffcc4c62f4da"
+    },
+    {
+      "id": "shape_000859",
+      "image_sha256": "2f45088c5902c0bb499d441a8c6bee1db5a689e0958a0ffb04e75cbde4500411",
+      "voxel_sha256": "35d4e10e0f49cfabc3438d66ea94ec86e71d1b84a8de956d73117e8e77dac188"
+    },
+    {
+      "id": "shape_002266",
+      "image_sha256": "04a5cc10fafe001e6b0e1abac59e043e951802c2b7f45f1448fe89803910bd90",
+      "voxel_sha256": "ee56ff022612a4fb836099d3d0c344b6e451719619921e0710b0e0bb83fac21c"
+    },
+    {
+      "id": "shape_001084",
+      "image_sha256": "fa26e84e25d31e71de522ce16e3783040b03a412628295f6635530eb756d7d60",
+      "voxel_sha256": "750a4b27161c269a3fb31ee0114e83a55a76f456be6eb65c516cfa250e9cdac1"
+    },
+    {
+      "id": "shape_001922",
+      "image_sha256": "b268f6003c0ce2b5738c54444695c34cd87c53e1ae0f01bc50ac2bd3a7fcf2c2",
+      "voxel_sha256": "aede46411d675d7c5f4668c3e80b48aef6d7a321bafc132763af75d405516c02"
+    },
+    {
+      "id": "shape_000720",
+      "image_sha256": "5db41e98eb1241d8a67908440b289b3aac1c2b8554c2807c4e8cc18fde2dee98",
+      "voxel_sha256": "c24f4cd47de2db2879d6e5dd5b6252ae3ed69a7b829abbb81c86f7bf511c8a46"
+    },
+    {
+      "id": "shape_000045",
+      "image_sha256": "6ba19588cee415cf93331320c0361a753de785058888cce8000fdaf32dcfcfe0",
+      "voxel_sha256": "e34aea517d5cb43ee855493e229796c6b0baedf2f476d4923dd5f3de46a15545"
+    },
+    {
+      "id": "shape_001314",
+      "image_sha256": "724e0e915460c553f8ce5408fa736400ba640c699796388378bb628cbb734437",
+      "voxel_sha256": "5cf9f9e7b221549ab0751b917ec857fd8c69bfd86a508fe22722e284ca91d91a"
+    },
+    {
+      "id": "shape_001257",
+      "image_sha256": "7e3b50e783d70b9f12855dabae2b0f6af51f039c5b2e5f0f1be1d5ae8ac465ec",
+      "voxel_sha256": "8456403f83685a15b4c2af31391953993fc74d39875b51cce182688db1657e14"
+    },
+    {
+      "id": "shape_000719",
+      "image_sha256": "542a6a7adf51a5dc22015d3695340a9beb29db5240316adc3f6c48a6e3a446f6",
+      "voxel_sha256": "f86fef4d4a5094ae74b456069f8d0cb03269a4fbf4935447747a50f2727a4f2c"
+    },
+    {
+      "id": "shape_002053",
+      "image_sha256": "c680bcaaa7c903a48bb30e1f117b3b38d57ab2c2f5c6033365d7ebad79c67fc8",
+      "voxel_sha256": "9bc2c3e6d3e6faafecbccace5aa1b3f6987d4324beab47531d34724a17ec4a08"
+    },
+    {
+      "id": "shape_002128",
+      "image_sha256": "2d7c49da52db1856e9bc4827c274bcd349c8be989f2c871c72299edfb138aa9c",
+      "voxel_sha256": "6236b66df8282f285e8bafc08aa8e68cb95266b13fac88fc31c1f2f00130619d"
+    },
+    {
+      "id": "shape_001935",
+      "image_sha256": "3b3cd7562c5d568ab07c814463678d85afac9a3ac5b2c1d83133631ae4958087",
+      "voxel_sha256": "05dade7dac26dce77cdc3221589141de4347e3f10d56fe41d3ed636f914456de"
+    },
+    {
+      "id": "shape_001057",
+      "image_sha256": "eede1ef668ed16191c3be1209f97944483066fe93b0e37df58dc9b6233755994",
+      "voxel_sha256": "513d23829225b55c2d060b9845e856593ef67e24c299f04c4d920475f78a51bc"
+    },
+    {
+      "id": "shape_001289",
+      "image_sha256": "1fc4efa27ca578c15fda5983c57e14c50117b2041fb83bf33b7fd04fd156c5ef",
+      "voxel_sha256": "68b5120f0ec6df62d630c34a334ada25619d1f37e215c72303121f7d8e981ecb"
+    },
+    {
+      "id": "shape_000409",
+      "image_sha256": "b7097582709acc7c649234bad9073bc8394e497e7be6a0d7fc7b2ca6f0dc13b5",
+      "voxel_sha256": "a81e84337f6b743820c351a272c9e8aad3b37e8c4a7f4bf93159ea63d386dafe"
+    },
+    {
+      "id": "shape_001345",
+      "image_sha256": "4749d893d501c5fc1ce2787586bfcd00690bec513a218c9e6430683ab5a727d6",
+      "voxel_sha256": "35971b5ecf3cf60af910933710f191935b7d2f8789630f11cf8baabda2403ebb"
+    },
+    {
+      "id": "shape_002554",
+      "image_sha256": "3011ca1aa8b4cdc28650375a41af4867693dc12b2bc86b8ec6c7e475a4ee1f6d",
+      "voxel_sha256": "bccab4af69574332c048873d7579057f4ddcbed49c40e82f3a0be144e69acd39"
+    },
+    {
+      "id": "shape_000481",
+      "image_sha256": "ef9d215b5e40c3801d2c47287d698395f5b101c6ad4be41a0f655baf7565facd",
+      "voxel_sha256": "528fd0d0f43edcf04e003f34c3e091346747dd7def22f8b4f5c51f6d1dc3f006"
+    },
+    {
+      "id": "shape_001149",
+      "image_sha256": "56a34ec7bd56acea0ef2de7a3d10c5c32c8bf04bde13c97ee685462b6c3263a5",
+      "voxel_sha256": "fdb23c58c6a7506625a3b6f602a2ec8a191846c4f2d25777d2223ede12a0ade4"
+    },
+    {
+      "id": "shape_001944",
+      "image_sha256": "009216029a55fc92c1d3fbe2812895c251d6bb2c3d6324bbe53219aa30402f82",
+      "voxel_sha256": "937256e88c454b48157d9d9c6dda01c68eb543b865072da3a119ee7163fc7cc8"
+    },
+    {
+      "id": "shape_001226",
+      "image_sha256": "a75c9d231aa302b127ebf3c901df03149792ef04d67064d49028527a6224709b",
+      "voxel_sha256": "cacc3ad62503d92b30cd7f774ef57576488ab782add82c963fd61fef69191982"
+    },
+    {
+      "id": "shape_000917",
+      "image_sha256": "5f46b08a272070962a4f91e52ba03f8ef0375df8211e0ab19581168dbc3b0b7c",
+      "voxel_sha256": "1e47b8349f266135a44506c551b4c4ec0828d7690cfbb655c3b7f47aba4465cf"
+    },
+    {
+      "id": "shape_001467",
+      "image_sha256": "2c18d71fc49695caada06e5dae1d6093f904a0f26624f64b31689051f92139b2",
+      "voxel_sha256": "6cfabd43f446d5cb2bcec7183ca8754dafbbe1e6a18847d735e3f18679f22680"
+    },
+    {
+      "id": "shape_002183",
+      "image_sha256": "131572a2d30b7305aeab999ad4ca6d4d027325a0003b004a423761bbe108ec29",
+      "voxel_sha256": "b3f274f4bd3413e1e12b54b67df35cc2cded09b6ab28f52e6350d0c6d2fc535b"
+    },
+    {
+      "id": "shape_001120",
+      "image_sha256": "846567e41f6a646717ce170b0d54785a9efcc7e30c2878e05efad5372470a993",
+      "voxel_sha256": "aca22178be2daf8b427b3175be429d9b5b2b12003a1be43aa6f24fd52d69e6e4"
+    },
+    {
+      "id": "shape_002389",
+      "image_sha256": "76cfe1754ac5f84c50e4cad2b06b99c60c7bfb932a192d77619822fb2a126708",
+      "voxel_sha256": "fbf835061cfad48689e1f4de201af263378de0be7e5973940944cd01a0923b2b"
+    },
+    {
+      "id": "shape_000622",
+      "image_sha256": "a1a41214a4ca903b3eaf161cd16e537b87efd32782179a372962d2a748722684",
+      "voxel_sha256": "bc08832f32bf8944514b1b2386b2f14a6819044bc4b03becf6b8d706ad18c213"
+    },
+    {
+      "id": "shape_003283",
+      "image_sha256": "9e38226e0af5bca9f964a83bdcf698e3f3d3da8def94fa4b8fbeaaf9fe17654f",
+      "voxel_sha256": "96ace036cd437d6e880079599bfe74c0c2db49329bfe21bc2f04371fb143e293"
+    },
+    {
+      "id": "shape_001044",
+      "image_sha256": "01000780ec9f9bcd4767f0e6402657e11454fe81b3910f962409d1efefbd2ff4",
+      "voxel_sha256": "fa5fb7a44a3012d6863cf874f9986dbb273f36587436af99f1f3d78bd375e16d"
+    },
+    {
+      "id": "shape_000108",
+      "image_sha256": "9c002ce8d71fb598ed738191d403a175807a5c1e58471e15248885ca2cb32afa",
+      "voxel_sha256": "45a7c2a5f15a895f93c1a5b863c9c0c2bab925d5dde2cbfb483f18ba21190cad"
+    },
+    {
+      "id": "shape_002386",
+      "image_sha256": "0a3d6a45613aa535bd412acb21fede3dc4d896b9a763d5174c03d27b8d43f480",
+      "voxel_sha256": "900eb39aa3e2b5adab32e31b1dbbd0caa7695bc0ebd2c386aac3975ebf5f32a2"
+    },
+    {
+      "id": "shape_001619",
+      "image_sha256": "d5ec7de14e0664ad04ad948039962fde6cad978439e23492d97b9d63a15c8566",
+      "voxel_sha256": "47a09d9eb9375c1c2e378d261727d28f6ad776089a56afd1595f151243562e3a"
+    },
+    {
+      "id": "shape_002251",
+      "image_sha256": "630eb326e65a22a07e91d85df50a928c74feb4a70a1e14564a68a2c2a799feb2",
+      "voxel_sha256": "cb8138fa86c508aba8e54d055e47531649439ad047c2a59012b37beb24f2deaa"
+    },
+    {
+      "id": "shape_002126",
+      "image_sha256": "d418f9b50494f6fc4776dd234de58808ad9e29c484ee45bfa95b9732c3be865b",
+      "voxel_sha256": "a74423953c5d523a4f03d3150b07d17bf93fabf1b65220d7c799349b0ddc656a"
+    },
+    {
+      "id": "shape_001359",
+      "image_sha256": "08a42cd864d0d8a37830a820e148e33bf82219fd06f49b74486012d0fd7825b9",
+      "voxel_sha256": "35d4e10e0f49cfabc3438d66ea94ec86e71d1b84a8de956d73117e8e77dac188"
+    },
+    {
+      "id": "shape_001456",
+      "image_sha256": "2db8d13070f096286fb8a82cec78e0c568585c689bce23ca59f01a777c176aa8",
+      "voxel_sha256": "67fe7004b416bdd1417ab2018de0e4978cd31d89dce55a6ffafbce7bf39e6dcb"
+    },
+    {
+      "id": "shape_001112",
+      "image_sha256": "30048656f8420eb3d45453e4dcde740ca911b5b515fb5c2e00dd2b2ac8a8889e",
+      "voxel_sha256": "989289b7c67106cde4b7ac222bbbd914d88af8b13339bee6c27716aea7b5ed08"
+    },
+    {
+      "id": "shape_003174",
+      "image_sha256": "1a330acff92d985e1bb9e0c20d5c05a2711d8b0364f392193886da81160d7bd0",
+      "voxel_sha256": "1c7e50ec0ad4546f8b67f3ed614fbb1e6a3e1bfe4ae0a092beda24c5c1ba0689"
+    },
+    {
+      "id": "shape_000068",
+      "image_sha256": "9d0ba351654aaa4f5de92e321935160f1ca86b59b565a3b11c78b9ef932bf397",
+      "voxel_sha256": "548dca686e5808b972d5c8e24bd50f0b6b74542f969cadece629e5a3c13b634e"
+    },
+    {
+      "id": "shape_001107",
+      "image_sha256": "f2e2b9a5c6d6efb756a977189833c8bbb9fecfb76f0de934727c789e817e1090",
+      "voxel_sha256": "4ec4096ca2a9cde955d467a6e65ceefd40eab7c8048c66359e045dde07cbc814"
+    },
+    {
+      "id": "shape_000933",
+      "image_sha256": "0e8b3d7d8fb89322437827d3a9b031e76162db59f2c2275b3c8816064759f94f",
+      "voxel_sha256": "27624a6bd96674b0d9eeeaa9b5f9a1d556c436b44bda00f99cf30d61135dc465"
+    },
+    {
+      "id": "shape_003204",
+      "image_sha256": "8df9d932ec1f36ad4fbe4eecb90d75f7f4da348c3db552988aba0088edb11504",
+      "voxel_sha256": "f87f16cb3ff329e4284f93f95794ba09857e5f37846b54ea480224b47e6ad433"
+    },
+    {
+      "id": "shape_003041",
+      "image_sha256": "8385379ebafadb2505185c02808b2e27bac1ff3e48fd376dce34771f660d35ce",
+      "voxel_sha256": "97e89a210e9364c01be13126953d0cf3d00e86c9dd32b4ade02e474d77852686"
+    },
+    {
+      "id": "shape_000230",
+      "image_sha256": "cd7e3bda54e1753159efa043a9d49efcee26fcab67a31643f31702e45a7062f6",
+      "voxel_sha256": "241b75de6a4345828297b49e75f3385f659735048b4bf066a80bee7b92629400"
+    },
+    {
+      "id": "shape_000470",
+      "image_sha256": "513c52455609b27aed8773fb214aa12b21a9d79a162379094757eea6f2856742",
+      "voxel_sha256": "7661df7dda9fdc99a849b98e25d9c65b30c01bdb2b7697c3f17db422633152c2"
+    },
+    {
+      "id": "shape_002739",
+      "image_sha256": "70533e7fc8828f8268f6b5a8ec018672398a990192871815c31e2efa82550da1",
+      "voxel_sha256": "272162e4473d3ea3d25ec49f1215a7d1392971dc6dd8839a02940bc0139d7c97"
+    },
+    {
+      "id": "shape_002540",
+      "image_sha256": "0d7e4725d5d09a44184f4d5dfee9831e9fbaf02743c0b69d33ea090c0c18e8a0",
+      "voxel_sha256": "e335f6248d03aee9883fb59568c83c1598cc8cb1e88ef87ca0e378309ef898df"
+    },
+    {
+      "id": "shape_002247",
+      "image_sha256": "b763b6436e8b7a05709d452a158907ba7510cf058ce50c611a4c5c18bcdd8c02",
+      "voxel_sha256": "f2f6c714c2f9f9dbbe853ee123ba054bf1d2fabe9bd3a19d62e103ff85b19d87"
+    },
+    {
+      "id": "shape_000890",
+      "image_sha256": "815abc7c1c84e8eec20eeee22249745de2363c3c5e8d8f24701f71df2a1c0904",
+      "voxel_sha256": "7faf3b049f011794bfb1aec6d308aba6e7719695ba586b3fd7cf071fc98da819"
+    },
+    {
+      "id": "shape_002582",
+      "image_sha256": "89a5db012c4bfc22f5de44a5df329ac457039204dfe502299b7489b0ebe0e847",
+      "voxel_sha256": "1da2e8c7f84260ca1378631a1d654f246069ee1bf75c680d1a9942166c2550c1"
+    },
+    {
+      "id": "shape_001768",
+      "image_sha256": "d419377b1f35f1fa9c65bba5d6aad498edd3c716ea0cf017bfc1f903b67dd1f6",
+      "voxel_sha256": "fb6c22601caa4c8d09bb97f08ef513585f24c939a15347c6149d714948da6769"
+    },
+    {
+      "id": "shape_000415",
+      "image_sha256": "7c2ab761439cb1045128c14e5ef2641ab1634a175e69a05dfd3f2b36903ac505",
+      "voxel_sha256": "f793ea456ebe2bfd5dd1b11a91c915d87b94673ee484760d9a1b3f7c9288f839"
+    },
+    {
+      "id": "shape_001706",
+      "image_sha256": "2c18b1bab616d3631128968715c5bad37fc3ad6d49b77bdddd412c75ca5465e0",
+      "voxel_sha256": "a1b05fdeb9ee42664dc048c6919fcc08f37ba8d97467c3e2dafa786ca5087dbb"
+    },
+    {
+      "id": "shape_000495",
+      "image_sha256": "591b3e60559370557a90efd2cee78ea7d06ecc26349bb0b616d9be2a1aff33a7",
+      "voxel_sha256": "3a1bc2bd90e3089a9fa2dcf58501db444965a1f951e5273ce1f6bde0d120afe4"
+    },
+    {
+      "id": "shape_000578",
+      "image_sha256": "c6e78aac5b20118850885709c783280c8ba42ec2e583aac9f0c423eac567a7a1",
+      "voxel_sha256": "8f588d17103e0d2641780a68a4aed9d96d5a3039ff04928bf157884144b10f93"
+    },
+    {
+      "id": "shape_003081",
+      "image_sha256": "4fecc1dc2c3638c98cef7b58662a38a30867d10ba12b0483efd04a044299e162",
+      "voxel_sha256": "dd398da641fcb871b47957ac57d85004b126a9690f613365cf3b3857d4ddf754"
+    },
+    {
+      "id": "shape_001276",
+      "image_sha256": "87d55ea8daaaef89e6e71f66d64ab2aeab2bdc6a8b9dddefdae659438b6744a9",
+      "voxel_sha256": "1ad0d4d6fdcaddf0bda8bfda854b3536649936b846cd8c4cde98bd3240bda2d0"
+    },
+    {
+      "id": "shape_001655",
+      "image_sha256": "5639d9209f5cd091ffeb6c97d202ec628dd38098e588439f136bc7a5ab77dc89",
+      "voxel_sha256": "d9dca604b19327cedbe6bb699d71e45e442b46a939bf5203ba0e759815d9cb57"
+    },
+    {
+      "id": "shape_002446",
+      "image_sha256": "c3851fe3eae5fc482d1c9b16b46b5905d7e64d2c6afa90e370b75ca1656ff39c",
+      "voxel_sha256": "b840670337e47b8764cc9093e92bd38409c2495257695a6e5649f9a440682af6"
+    },
+    {
+      "id": "shape_002462",
+      "image_sha256": "5d458bef479d4501e30da11be2ba094b90768337195d8d4108e4f1198333645f",
+      "voxel_sha256": "6578929d320a0a7484427b0504047f5330cfc1557c15dbc57a25332d21aa4f5b"
+    },
+    {
+      "id": "shape_002552",
+      "image_sha256": "cbee2da72083469b6e83e0cf8dd54d792e534830b1707ee4b2fc8d2002792457",
+      "voxel_sha256": "69d81b2bee0d143fbd64e687e90f9fb525cc829600a587e3b168a2baa8400dd8"
+    },
+    {
+      "id": "shape_003084",
+      "image_sha256": "da337cf59d3fa281a0269da5824da54db82143fe308492e963c50e0b6f53a57f",
+      "voxel_sha256": "199e47d617828d6ef99c471d215c65cb4ebdb4108a22cb691c962c65d47dc6c4"
+    },
+    {
+      "id": "shape_001714",
+      "image_sha256": "cb4a6eb0444f4ce14fd92890f252cb1cb411700b823e80b36223f013b3958256",
+      "voxel_sha256": "5942ad8b4dd79ff1508a1f3cfeffd27c25bed1f556ad32f6abb40faabf41198a"
+    },
+    {
+      "id": "shape_002280",
+      "image_sha256": "1515a18ef924b93ee48d6a52fdd1ca97f44138de2bebc2b5b7fc594418f2c65f",
+      "voxel_sha256": "eba9e32c2d9b791e3bd195e578e80f18464380701a759336a8e4f189bcc3f0c9"
+    },
+    {
+      "id": "shape_000536",
+      "image_sha256": "e2ae577b92e50527b34fd40c5b396974995342d7a3e667b56ea2c7422a6c163a",
+      "voxel_sha256": "53b29b7f96e15262baa65cb6dca773e144dd6a2d9c65163ecbbdf486de6ed814"
+    },
+    {
+      "id": "shape_001412",
+      "image_sha256": "edb589a21c0052eff82738cc3b6e815d653576c0024e45d9887fdf651a57d7a9",
+      "voxel_sha256": "55cde609d36c064b0739c06b005fd45ee6ec9203c3c4c36345e1885bc2ccc9ef"
+    },
+    {
+      "id": "shape_002984",
+      "image_sha256": "cb07a4221dd26493a2eba98082291a78b7343e46c2c0af9af0908d2fc3433fc3",
+      "voxel_sha256": "8cb1c9aff20699be8a75b9ba8991bb8272126f5eac87966277b8501873d49d07"
+    },
+    {
+      "id": "shape_001963",
+      "image_sha256": "b92574db359bb715c84f74256a270e5b0b56f4cc62d59471d7e4c6965c1e0035",
+      "voxel_sha256": "ea7cee75015275580a3b7e1ca4e027a3e5a6113879c9f07888c0a17b200d9c1e"
+    },
+    {
+      "id": "shape_000191",
+      "image_sha256": "c236e2735e2f578f113189317d97f1683e1c81175266490f6a8cba677fd33798",
+      "voxel_sha256": "3f3ba5653c7d0d9625b7f304030a2f05c041f49ac61ef1ffc0b19c0ebb535beb"
+    },
+    {
+      "id": "shape_000441",
+      "image_sha256": "cbf8ea65f9d4a4deec31588429cebffc4dcb1168ff71919ea759fa350075f1c6",
+      "voxel_sha256": "e20222a392728d85b64680b8c6f87a742a57e44980a85b3671cb4d577338885a"
+    },
+    {
+      "id": "shape_001973",
+      "image_sha256": "76449315ec2a2acf3680cb3c5ca162f13dd04432f4c4e828b62bba1644664b8f",
+      "voxel_sha256": "1ac13b67b85364ea3141b58f668f6d0bf6631a849de12fff26fcc295d73d8c8b"
+    },
+    {
+      "id": "shape_001321",
+      "image_sha256": "1742d4154d2bacd1eea05c2a23b59a2f7caf431418ba536115d7b68485099dbd",
+      "voxel_sha256": "9040d854eaae37b5998ddc7c079874509a351a092a13e89cdafc5a3d1f3fe656"
+    },
+    {
+      "id": "shape_001711",
+      "image_sha256": "4e4c6804e03b2125a16e782d2d268581e3be4112b1777d2d7f176c7f58830cb7",
+      "voxel_sha256": "7a658b281386e99966fa7f6317fe54988e4d4cd3cb807dc310671bea9d9e3b6c"
+    },
+    {
+      "id": "shape_003057",
+      "image_sha256": "1301ff3b11605c95ab67136bd891d2a51c8fc374c4e331bc10a2e624c255ff5f",
+      "voxel_sha256": "681aac69b7053a0c48f88a8e24f511904abc12735191593b655b9e1b3d327225"
+    },
+    {
+      "id": "shape_000551",
+      "image_sha256": "0e1a151d91c78c35a925824d0620745dfcdb9fc71fef835be40b5e466aaba8e0",
+      "voxel_sha256": "56f38947bd091e18194383a9af135a618804fa19c0b17b03246f7fa81f04ce40"
+    },
+    {
+      "id": "shape_002381",
+      "image_sha256": "5b1eeee22a37c7a0849e1a9c4ba270ae19fea7c7afa7fc01cf6c389ece9e9128",
+      "voxel_sha256": "0d43d5a30c88f04afc2e2c0c3a699556e703ad69ea10a9e0777a0561ee4f6472"
+    }
+  ],
+  "validation": [
+    {
+      "id": "shape_003076",
+      "image_sha256": "162d2dda8b6419c95e2973229f8ed38ec7f3a1eb371dac47eb0f4f57ad0c711d",
+      "voxel_sha256": "860d4e348eb1475b638be003b4a0254610a52bce28e40eae43a07dd10342f071"
+    },
+    {
+      "id": "shape_002832",
+      "image_sha256": "10bd17b864792fa875aa4b2f2c2dbb9e58867182ab46e115748ae6ea452ecc8a",
+      "voxel_sha256": "811d05c29bfdb2282e2d477e096b91aaa7e436074eb8e2e0c27da8b34397fb2f"
+    },
+    {
+      "id": "shape_003037",
+      "image_sha256": "a5d36135cfaf7cdd3b16414094c8160ff063d4c55d51e3100e557409597edd30",
+      "voxel_sha256": "6d06c7a8280972ee3726030afb8f890fa92f9d0c7185761e0fecf4aa866e6864"
+    },
+    {
+      "id": "shape_001646",
+      "image_sha256": "cf016a5b23c76ee3b81591a55d863f2a502f6de7fa2045ea8dde824d9963f754",
+      "voxel_sha256": "6c1ab6f3572a92bebd8f4a94b97dc3e5212226f9dd731cdce95aee1c90a27609"
+    },
+    {
+      "id": "shape_002758",
+      "image_sha256": "dc6c4694579cec81364ce75e64bdbb1af304a006fe07d7e67fc52649547f5e76",
+      "voxel_sha256": "76e17c8e4fb8fafe0c9dd96ea0a1228f77206711f28663796a9d5eca323db848"
+    },
+    {
+      "id": "shape_000216",
+      "image_sha256": "25f6ec4c18e1e51d94949203b51e05b11ea29b64e87107194422970545043c59",
+      "voxel_sha256": "f574182bdf01accad7526f36a0e49e0551753ec4b05c75f31d11e333e284b16e"
+    },
+    {
+      "id": "shape_000250",
+      "image_sha256": "9bc63407cc798f69442cf4502c8c21976684d6878f06c846bcc66796e49fbf81",
+      "voxel_sha256": "258caa43fd9bc65ef967e3f75883019442518868e82953b0d244cbc483a8e878"
+    },
+    {
+      "id": "shape_001172",
+      "image_sha256": "b8322a576df8ac6fde7f7369e42bc79b0513326e7651b84febd441ca81c800cd",
+      "voxel_sha256": "580028e6da36f2da9857c1df6ee7e6ba536c61f8cc99aa7fe0cb844dd72d1877"
+    },
+    {
+      "id": "shape_002240",
+      "image_sha256": "eaa46c225759703eb0c034b034c622a95320f847152358ba0703ca4980d5431f",
+      "voxel_sha256": "d6f6468ec3570679d100e678462662339298cb4c332edf61da13db6687a67664"
+    },
+    {
+      "id": "shape_000803",
+      "image_sha256": "1c718509b68eac3215ef4f36c17a1abd558b44f01094c30d03ef4ff09db8d15d",
+      "voxel_sha256": "1ccb2e3b60127eb46a43aa7aaaff45778e08682e314884ac524697bd7fd8b4fb"
+    },
+    {
+      "id": "shape_002931",
+      "image_sha256": "b7dbd9f68f77dae41c8564eaf31850ef901a38fc00d21d4161dfed2722e0df7d",
+      "voxel_sha256": "607439796ace933aeeee010ccaf9c9190ef663fa202d99f7dc1a6e962cb0d1ca"
+    },
+    {
+      "id": "shape_001801",
+      "image_sha256": "c27af908f2b9e95c18c92d361d6feae992a24f33aa40d3086f622a7b334e3693",
+      "voxel_sha256": "3fab3fb44757d20eebd0a53b6e2b2f806a69ce887a1dd594faf9a0352382151d"
+    },
+    {
+      "id": "shape_001417",
+      "image_sha256": "f70c33d7276bcc44e111c88bd74dd9b1b7444a1f34a377d25a6d95fafbb2187c",
+      "voxel_sha256": "1e47b8349f266135a44506c551b4c4ec0828d7690cfbb655c3b7f47aba4465cf"
+    },
+    {
+      "id": "shape_000983",
+      "image_sha256": "a7c01b98031dd71e0995b4de1b57e868993ad4dce495efc7ba9af03e2b9edf61",
+      "voxel_sha256": "08d8d842b29a83859c330c607151869054b7848810f49c9bf58cb363d452f66d"
+    },
+    {
+      "id": "shape_003240",
+      "image_sha256": "661432f553edc7a528bbde0e49ce3a87e65969fde07041bb57427eebbdc679c3",
+      "voxel_sha256": "d6f6468ec3570679d100e678462662339298cb4c332edf61da13db6687a67664"
+    },
+    {
+      "id": "shape_003119",
+      "image_sha256": "131a01dcebfe1324b8d19288b12630eb3c66d3197f8a95f71907067d902d09dc",
+      "voxel_sha256": "2407f8087b1cc341ca4f1636bd158c0282a31825102ae6554974c1ea8ba36fb5"
+    },
+    {
+      "id": "shape_001246",
+      "image_sha256": "db730aca92c9ee524e4807fba5ff03256695fc990da1da234e017270f8b1611c",
+      "voxel_sha256": "07c37114553878cd19575eebdbbb1b1c6bc4080322611b03a5e0e4dc59ad867d"
+    },
+    {
+      "id": "shape_000841",
+      "image_sha256": "8a5f2328d1dc3066f1eaa14a72a58a7659471b6db761b84cf44336f660c7058e",
+      "voxel_sha256": "9ffab8f82b7f80db6d2827250efe0c0b8838095f589d49531a04a8c40c90e379"
+    },
+    {
+      "id": "shape_000209",
+      "image_sha256": "2dc662d508598909d6de3c926f32c71671aa4e67fb98285244218ffd554425de",
+      "voxel_sha256": "15a4c60754b4ab45123baff8f81e57b7a20445153a5dd28d81b66321e623692a"
+    },
+    {
+      "id": "shape_002767",
+      "image_sha256": "e8eec32cc99519f5b17c5c7f6c73d3677f8acc958c52cc4802e2cfe805f3babd",
+      "voxel_sha256": "f00048e4670cc8a678dae026e43576013ffc99816f852d7af92f0ef8ffec880f"
+    },
+    {
+      "id": "shape_001004",
+      "image_sha256": "292c460101d7698ba7e00de06c8965350fe4d8297161759b1a1fc03e09cc26d1",
+      "voxel_sha256": "b23f9d11ca21f97dc537ca5c1f120afe92456deea42c82b77ed9d44808985c86"
+    },
+    {
+      "id": "shape_002291",
+      "image_sha256": "aba5fb980e2d206ba19909e5991b47997196685efcf029e08d99a3451b6a780b",
+      "voxel_sha256": "9d316f5c7fb262503e021d2d4f1974a8af4e6ad7f66f4ce3373d23371f1b2917"
+    },
+    {
+      "id": "shape_000177",
+      "image_sha256": "9cb727f1899a5bfca93827388abf8172dea641a0939d7efb0c996a3664c7db49",
+      "voxel_sha256": "98e1f9eb5e9ea4608bdf604387689957a5aa4306d14c035a2a467782270bd724"
+    },
+    {
+      "id": "shape_000113",
+      "image_sha256": "c8df2f2dd88a31289e3e9ce589ab421c17136845889d5c67bfea20560c16f8dc",
+      "voxel_sha256": "77a7c16231612d8b13977be8c5ba3f15851c55a692a04d85eedeaa6077b8efb3"
+    },
+    {
+      "id": "shape_000219",
+      "image_sha256": "f9e03f10545d6bd2cfcbef863b29983a58645ac307994191b1a4d1bc30e3a5e0",
+      "voxel_sha256": "8e9841d602a9bdcbf6233d69275a1231aae5496c52182c9b7a8c7770a921d808"
+    },
+    {
+      "id": "shape_000500",
+      "image_sha256": "a52b05a1f680323beb7d923bdb3dac6ce9255f0020f568ec1deb4796d75252f1",
+      "voxel_sha256": "5ba599e4e64aabdd308c6fefae2f7354f30b2eb2ce544816bcee8538a6b5b217"
+    },
+    {
+      "id": "shape_003121",
+      "image_sha256": "201046a1b2e86a95df73d2f84af01b7073618932df8e36aa18a2db880c7dae0c",
+      "voxel_sha256": "7600cfe5a5f5496048081b1c1b55ac250c407c38e5998d2949e930632b0e4981"
+    },
+    {
+      "id": "shape_001464",
+      "image_sha256": "a79f9fc3488fad2080bb24273b1840ff73b0482f398bbcf367ffb09419cc6ecc",
+      "voxel_sha256": "63fd1b9425dff6775ccd3fd9a23c8c8972108c8d1df1c027eb41affe97c57ccf"
+    },
+    {
+      "id": "shape_002792",
+      "image_sha256": "3ee262ae5c3990c84f0260c695db3ea1a5087b24ac8d4efe5c882831bb1e77c7",
+      "voxel_sha256": "b9b86c625d45c096e839071881709b4ee01d1574579b1d03dca8ae91ad35d0c4"
+    },
+    {
+      "id": "shape_001020",
+      "image_sha256": "d57cbb32a99e423e6c71a69e4ea364db6b4a37f835239f51cb7617c6d47203b7",
+      "voxel_sha256": "9b9cfaf71573d66380bf5544127522f1d26789c82626c58a45962349dd9636f9"
+    },
+    {
+      "id": "shape_000396",
+      "image_sha256": "a893b266de5ad3e42b437c6043d4004b107f404d784c2bb9aa889cc814afc985",
+      "voxel_sha256": "4e44cae9d11a7d2b599b53d2d639cece38440709bc8fca9b6cdeb200b563049d"
+    },
+    {
+      "id": "shape_002932",
+      "image_sha256": "e1e28526b49fcd27daf9be2e9457b61bd4675239ea463e94f9ec51af8bb2516e",
+      "voxel_sha256": "1a829089c5f950e4d8b2a126af3ef8248f9153896fb14435504e60686f5c421e"
+    },
+    {
+      "id": "shape_001110",
+      "image_sha256": "3baa91b654bc9847ca71a52e35f6bcf6ea9d59b8fa6fd4e0cc3b43dd25eb5f88",
+      "voxel_sha256": "79abddca914e5700e2499dbff882e4a25dfeba3e64c61f295d47a98ea5d2d2ba"
+    },
+    {
+      "id": "shape_002944",
+      "image_sha256": "745594b47481a1ff691f5a1cfcf0b03d28cf1b1d3dcf16576b200d9ff1e4ca15",
+      "voxel_sha256": "937256e88c454b48157d9d9c6dda01c68eb543b865072da3a119ee7163fc7cc8"
+    },
+    {
+      "id": "shape_002964",
+      "image_sha256": "d977edcded1a0ada1bffd37ce00b6fe7b46bab1dc6647584ce80c8c6fd35bce3",
+      "voxel_sha256": "b8c4c6c332d69acb7090899c7b5f22261715a75bf2d76dedb785dea5b5999f59"
+    },
+    {
+      "id": "shape_002909",
+      "image_sha256": "33aec513f3ca3f3099250e65d1e82eb4e29b86140ba9a7a740e071d2153afe15",
+      "voxel_sha256": "46a16d17c2f307cc99a035f0749092d5f3bca7e8f2e759931c0dc012ad48e2bf"
+    },
+    {
+      "id": "shape_001660",
+      "image_sha256": "da77b246ecfdf13bff5c4c012ce4950264c6c6cc90e82eb7ed56e8acc2035713",
+      "voxel_sha256": "d23f6144f2a61e9e3e5c394357ed0628a748d1c99695e8757201a8450213669f"
+    },
+    {
+      "id": "shape_002852",
+      "image_sha256": "8e12e56df89ef89e5c8b437980c15cc69be1f232c110b0702e0c2bac43b15023",
+      "voxel_sha256": "42bf1c1b3f2e5eb9846009dd9adefe23f7d28283f23fb8a894d211a3efe4a62e"
+    },
+    {
+      "id": "shape_001391",
+      "image_sha256": "26c1d095a607d1079093c6859c35504f9a8ec9c3b0e858a984bc8ef203d7d4bb",
+      "voxel_sha256": "696168cf4ca161786bdbfbb72527ed161b5c3616787ef0c038aa6d4951b026a1"
+    },
+    {
+      "id": "shape_002819",
+      "image_sha256": "829119ee4aac8380c117ec71897fa92ef108b1c113ac611432b48129555978ee",
+      "voxel_sha256": "53ae2fc1dba52d2edc2c709ab66aaef78803976a375099b993a544f3988e5b77"
+    },
+    {
+      "id": "shape_001588",
+      "image_sha256": "16d82680d79cb813c7ff743e94e6ffc5a57028dfcc04b9e9fcf2d461f718ff54",
+      "voxel_sha256": "4e56e7aee346021c793cad0a3ee24bce49700f50e21b0dbc642017be5f9a3135"
+    },
+    {
+      "id": "shape_002843",
+      "image_sha256": "7401a8ca064614289fca9474b6bba3e643226aa9b6a96091699387326a4137a7",
+      "voxel_sha256": "217ccfa0a27ac72e4381c38167f1d517e54aee64792f2f5728449e58a2d8babc"
+    },
+    {
+      "id": "shape_002629",
+      "image_sha256": "d130f99826a9c48d623c4137ca2f441250f4c92bdc2401d527ffae10b06b1b63",
+      "voxel_sha256": "767265e50346bc26a13513be0cc8b892c8a22a6eb2c04fcf9093f6d9bd5f6c48"
+    },
+    {
+      "id": "shape_003090",
+      "image_sha256": "59d160c1fbfaaf736188c84f040dafddfdbf70236543c0b021bcc3c4227972db",
+      "voxel_sha256": "75c872f1c45cf3e6f29428b733f344b569c8f056853b25017d4fe1ed32643e1b"
+    },
+    {
+      "id": "shape_001586",
+      "image_sha256": "e90fa65c40f167e63f6b5674fcf27bfc986298b7c0ae3b21ae256602b75d110c",
+      "voxel_sha256": "35345c156eba709ba9fc3b8f3aeeceeeb2f6fedb13a333f82fd486b4f30d3c6a"
+    },
+    {
+      "id": "shape_001978",
+      "image_sha256": "d0ad339ab94f823eb80b1786346a56e19b6b7049b9e94a422521809167abbe6a",
+      "voxel_sha256": "27c9b8d98d82a74a41d91428c7977df352e3a6625cd26ba0ffc987e9a1c4dbc2"
+    },
+    {
+      "id": "shape_001916",
+      "image_sha256": "632af186af647061ae77516f630974c584b6d4c874651433fba580700c709872",
+      "voxel_sha256": "363de9f7313af54ca954dd5c3fe661211fa8528956c5f3baec8da22d3963ccd6"
+    },
+    {
+      "id": "shape_002593",
+      "image_sha256": "6fac61ac6dc14b05df9a10c704737bc5cb757db164b22ce45d6442f627f188ac",
+      "voxel_sha256": "7e69ed78a091572c6b7926f78f94b20e474ec2e32c5643c5db71c27b17e5845b"
+    },
+    {
+      "id": "shape_000621",
+      "image_sha256": "8fe05a8b1ef4ad7d7c2dc2fd51ce18d6b7da765475633081284b5bd5c9f5ce6f",
+      "voxel_sha256": "11c4f25ae6126a2ee6af0d930ccebfec00b15e5ffd6811c3eed19319e5d776fd"
+    },
+    {
+      "id": "shape_000911",
+      "image_sha256": "fa4ecaee996f85f424f4edb358babe2c594d39cc9ff3e4ddc1ac88f417a3402d",
+      "voxel_sha256": "643957bcbeb5fc187e0703a72d2365071bae4781842665175db5fa48b95677c0"
+    },
+    {
+      "id": "shape_002245",
+      "image_sha256": "7b6a01c9ac96f90cb5539f67ec5e7ee740fd10d65f7596390ffadad45c24804b",
+      "voxel_sha256": "41073d5ed24074663a1566c20337fea460b3c15ffd7d0d0fe52f440f97c4682d"
+    },
+    {
+      "id": "shape_002133",
+      "image_sha256": "e58e97d18425a5b02bbfe34f057a6c30ab45c339654d55e90d395ff0bfd91bec",
+      "voxel_sha256": "3aa06f8a71af162bcbefe59a9db00e77e822d91916e24b7fcc4a966a2d219ea0"
+    },
+    {
+      "id": "shape_001799",
+      "image_sha256": "0c353ffd2dd764335a348f7c19b1f1b1d131744b06344f640eee322aa6707d30",
+      "voxel_sha256": "076ecc4fe96ae36b1a3f0ce366d1bb6130765a1d8bdb1b2ea1e3270028fc2eaf"
+    },
+    {
+      "id": "shape_000419",
+      "image_sha256": "6da2dc969b62cc9444200a41b4e881b6ea1ee097e0ba2aa86acec956c4561e88",
+      "voxel_sha256": "3d84ec40d1023581486d4ceb5b8d155f80f4c5c44049181265b31d3a271fef2d"
+    },
+    {
+      "id": "shape_003151",
+      "image_sha256": "920aca49f0b9e2c14cc38b5e1d334876b1fd3bee4bfa70f93e8a6ce2212244b1",
+      "voxel_sha256": "1237a85c85f8e9f0a30ae29a334ecbefb94f91da73d602dcdb36528a682c8208"
+    },
+    {
+      "id": "shape_000422",
+      "image_sha256": "c6a7028b51e4ac7bc2ecff7f3196c5be3350bd65c7e0d43a088810db50452751",
+      "voxel_sha256": "5ed5d91ec8efd109eb13c729b1a52aa9a57b2ac3b20ccb631ae946a04f0f4d9c"
+    },
+    {
+      "id": "shape_001926",
+      "image_sha256": "fd4ad3e9f777d9ccd3ac7e834f6f9dc81e11bef531afbd4548a9eb87f36c44c7",
+      "voxel_sha256": "284b9da7885f5ad03957dffd8ef53f095698949f2fe9522d2e97bb7e89e98b53"
+    },
+    {
+      "id": "shape_000400",
+      "image_sha256": "1437a17bc387ed0127dfe195f8ac75339df12bdba1b8637ed5e865d58bc066e0",
+      "voxel_sha256": "7e3adafa97d78e92a8612727981a29c1d70c4f66914b1cbb0a17940f420cd1b3"
+    }
+  ],
+  "test": [
+    {
+      "id": "shape_002692",
+      "image_sha256": "2e0f84e4ad8f8a9ece9b52c987379d6292519a451b59030c8c1648db2f2db6db",
+      "voxel_sha256": "2698b40cb540ec4688c055588897f8aafa29c02f79c79a579b0cac94bded5863"
+    },
+    {
+      "id": "shape_002801",
+      "image_sha256": "74da818b0b584eae8b05705160d9bb0f9a700e9d52647c8b9dfc8d3776be3c89",
+      "voxel_sha256": "3fab3fb44757d20eebd0a53b6e2b2f806a69ce887a1dd594faf9a0352382151d"
+    },
+    {
+      "id": "shape_001357",
+      "image_sha256": "5dc3f4145cf479b4f55ef27107ba4e756202e1ceb88b30d311ec14095ac8f4d8",
+      "voxel_sha256": "8f60f6f503f3908952b63115d7ccaee386fb018c20933bf355e56f5c415ed687"
+    },
+    {
+      "id": "shape_002994",
+      "image_sha256": "5722e42552e7619aa65c6f878440a30d11e86d326fcfd74dd763a2435782be46",
+      "voxel_sha256": "5cd62f3ac6bc10c3e7e582d28731a483f77b17df1d2588d429425ce57e74ba53"
+    },
+    {
+      "id": "shape_001155",
+      "image_sha256": "7544148dacd06aa4c7e35cee9cbbf255b9e5125badca854afb8d6cfc82eab428",
+      "voxel_sha256": "d9dca604b19327cedbe6bb699d71e45e442b46a939bf5203ba0e759815d9cb57"
+    },
+    {
+      "id": "shape_001639",
+      "image_sha256": "d078b27c6bd5d837090cfbb511169beb740f321be25d940a7c7680b1016addce",
+      "voxel_sha256": "6fa9ed7eb7f9b5e4601b45e600a68a5fecb75ea50272f61edbd4fb780c1be0e0"
+    },
+    {
+      "id": "shape_001346",
+      "image_sha256": "4bb57711843f95d1a40faf0930bde556619fa0da2fe22aa07c5feb59180f26cc",
+      "voxel_sha256": "f38c605672620477539ee6710da513bb43c098bf8a5908e956cadca441f81ca7"
+    },
+    {
+      "id": "shape_002019",
+      "image_sha256": "0aca18b8af5cce66486d1996ff194ce36f25ef7b7171e034a09ecb4ba515d6f2",
+      "voxel_sha256": "5f309ca59cb56f919c6c5cfc637797b303fc32e83457f7f0679b58e3c58c27fc"
+    },
+    {
+      "id": "shape_003213",
+      "image_sha256": "8baf76d9d86f03ee2300d9a437ef705fdf764947b97dc2b10af2564d857aa864",
+      "voxel_sha256": "50838f628219bcdba8f10d8ecb23d1d17be58f112ce268dbb5048d09114f7af2"
+    },
+    {
+      "id": "shape_002194",
+      "image_sha256": "9e72e9fc646054331db80d6178e380bfa4a51171b079d791fbca04a1cc74956a",
+      "voxel_sha256": "652701731b2f4c62de06944e6bae9e06ea82a76de9ff85c074ac5eebe21ba92e"
+    },
+    {
+      "id": "shape_000248",
+      "image_sha256": "38d550767e14795d5740440f46047bd85a5b22b3f0a138e1f21e00dd8a004638",
+      "voxel_sha256": "7ae44eb6a078b86635e11cc420cf81c37e9a3cd30e15be08bd93ea8456ce8ce0"
+    },
+    {
+      "id": "shape_002919",
+      "image_sha256": "fce039cff3818b00d34359bd9ec4a0352605ae929cc7d8b1731cbfe8096bfedd",
+      "voxel_sha256": "fa640566c7d7512cfb3cde63e2936694b0dbf777dbee05d6ccb8de85d5e9d673"
+    },
+    {
+      "id": "shape_000365",
+      "image_sha256": "9e6152127bfef616371d3c88a4a5cbea81f73636975a63a7bf5ada4411dfde36",
+      "voxel_sha256": "0a4a07e78bbca383f952c1138d1235c7826769d5808ad14254328a1b2f9e38ad"
+    },
+    {
+      "id": "shape_001038",
+      "image_sha256": "27394b9123d1abc7bb7112d457f0c45921487ba9880ce0bb0fd79a99bf81ad2d",
+      "voxel_sha256": "57f724f1ae1a65e013f2285c4ba2e4817240a97b1209781fad89345b6442460f"
+    },
+    {
+      "id": "shape_000263",
+      "image_sha256": "9031b8e856c6cd7e5958e6974daf425d581c2b12901b7109d28782f32f1c6a75",
+      "voxel_sha256": "fefe497e30e1d8f8146cdf0e995836430aab57e89452474c5010e771d31a23a8"
+    },
+    {
+      "id": "shape_002684",
+      "image_sha256": "8678f1c3ddef690f3640e7a54194d4567665724d92ce3ca2dedffaa205313c71",
+      "voxel_sha256": "2b064ce427c5afeb012bebe13abb5ad10e11d54a9093020b7ce26162a898342b"
+    },
+    {
+      "id": "shape_002625",
+      "image_sha256": "c14b399b1989cd0437f5dc3816e1a571e1f49ed070c5e848f49d5028c99ac8f4",
+      "voxel_sha256": "eeeaadb9e539a44f668b56b2ad34026819b2090841df3600d909b00456e6bc8b"
+    },
+    {
+      "id": "shape_002358",
+      "image_sha256": "d813e71cce3e293b1ecf481d83d5684b2a39331f3b2f749eb40db664ecdff0eb",
+      "voxel_sha256": "1147a77765e003ce2521e07d0861fd969a89f2fb09e3503544118115a71237d9"
+    },
+    {
+      "id": "shape_000018",
+      "image_sha256": "9271204f95b6abfa4b52a57e7a4da851b26165e10619b63eecc0ce093147ce97",
+      "voxel_sha256": "e7e8c3aa379948f5de70c167cfa3cef1620d077bc950a4a935850b048d625352"
+    },
+    {
+      "id": "shape_002093",
+      "image_sha256": "2066b0480d9ad4139866a5ceaf2b30b96d6157a97bdba8ac76803e763853310d",
+      "voxel_sha256": "7e69ed78a091572c6b7926f78f94b20e474ec2e32c5643c5db71c27b17e5845b"
+    },
+    {
+      "id": "shape_003180",
+      "image_sha256": "e5a7c7e24a68c5459e1a38024742e1ad0d061d5ed9e02effee94a3f339f9b8f0",
+      "voxel_sha256": "d0de381e5e701c3b014044596f1992526edad36e1a47a0fc45ed18e26efcf082"
+    },
+    {
+      "id": "shape_003117",
+      "image_sha256": "d2bd2d59a5ffdc7d46e71180fec47720b51aac56e5d958e733e2184d4cebf297",
+      "voxel_sha256": "a9c69dc1ddcb1cd507bd501766e1d4017a531f32fe31a85155d325bb16453083"
+    },
+    {
+      "id": "shape_001792",
+      "image_sha256": "7d0fc9d98482e2e0f1a01ac366939e8fdcd28ea81f072afce9000b848cecaa4d",
+      "voxel_sha256": "417ba5cacd1e441427db489f8d6e57c37581b4345cbb842db50f32ced5c8c445"
+    },
+    {
+      "id": "shape_002658",
+      "image_sha256": "2edb6a24f2fc29f6524c1fd9ec3757351e7dc3a9f7d9f81ab8b67a66c6cd10ea",
+      "voxel_sha256": "25624383eeb95d5c12f1fd1e364989bfbed87cbab8ca6075338c6a4c0699a665"
+    },
+    {
+      "id": "shape_000001",
+      "image_sha256": "0953cce93b1a7cd23fe33ffb78fb897fe011fe2424d60dd62a258f14f74dfd79",
+      "voxel_sha256": "8fe143b825a1a4faf0e6867e4a07c44fbb28da747108cef93017f269d3947b5a"
+    },
+    {
+      "id": "shape_002481",
+      "image_sha256": "c4c6003d15383f04ad31db0c57ec0fb1407bafd64af59e8734c9e9dea29ebef3",
+      "voxel_sha256": "97270dc7b7e3cc0f587c2f9ea2e15b8857b90449bcb9021e3ba9e41df42eaf6d"
+    },
+    {
+      "id": "shape_003014",
+      "image_sha256": "ba8f7a02b992f408e2e4ce175dbeb3e72e32feed5d1debe53fb9c13ce01a1d82",
+      "voxel_sha256": "feccd238edfc621f3a59d3de35a2a3987c93bc4f1bd7696bc9308d1be3a1cf56"
+    },
+    {
+      "id": "shape_001001",
+      "image_sha256": "c9fd4cc7a9a07887fb902bbe02ad17248d99eed6df640c4fb8c87ffa2835ee15",
+      "voxel_sha256": "afebc9751acfc97669aea3f5a87edc7c4ee545c72ac27129a2b5260d45de5d26"
+    },
+    {
+      "id": "shape_001665",
+      "image_sha256": "179b00b5bd61d39ba9cebf6121ae584b03a70a976f1556684e46973f81cd58bc",
+      "voxel_sha256": "ad7483226dfb5750cd8e96cea973a33ea695d2aaee62cbaa187bac1a101cc44b"
+    },
+    {
+      "id": "shape_002985",
+      "image_sha256": "16cfc9f9b3e6490b35f2626d7a06133e9863f6fcf9a6a1520560e2af5fa3ceb6",
+      "voxel_sha256": "0a0fe910b61dd626f8477a11443b5461358c64a0c2e679a688cb7ba3007f0f86"
+    },
+    {
+      "id": "shape_000298",
+      "image_sha256": "7444045df0ba998c9826c93f1cb0c1080e483514dc596402f348aba18467dabf",
+      "voxel_sha256": "c35acef1fecb5a7c5cad58cfab44f2063ec49502095f52c59ee403fb6017dc97"
+    },
+    {
+      "id": "shape_002293",
+      "image_sha256": "4165ab201972586b08f1d4b74e62b59602a61e225480f21d30631049d1bdcae8",
+      "voxel_sha256": "8bc86ca6c7dfadabfabccb2c76166217d604fc4b1ecd398a255511f6f0a7d30b"
+    },
+    {
+      "id": "shape_002740",
+      "image_sha256": "b3cc49fe547f6ce1da766f740a570040e2fdc8d7de3249d770e2d82e5fb63df1",
+      "voxel_sha256": "d6f6468ec3570679d100e678462662339298cb4c332edf61da13db6687a67664"
+    },
+    {
+      "id": "shape_001529",
+      "image_sha256": "8bf1930a18159a35c884e08594c7eeea55798a86a22e2947a459daa06f65e98a",
+      "voxel_sha256": "216b55d9ce2cf74bd26505e85fabbaedf730ab3a753ad3977615011b90488a01"
+    },
+    {
+      "id": "shape_001026",
+      "image_sha256": "9e88151a59302b28f0d96081768f36f0940bf0ef14e1ae360b2e1e68c2d2bc62",
+      "voxel_sha256": "21c65b2b96be03758ff85513c2989960cb7ceeb01a53bd573d2db18acd6e6fde"
+    },
+    {
+      "id": "shape_001712",
+      "image_sha256": "d6c15075fc65858db5696d231d3a88ee4f060262a74b33d5b160dd74c74f454a",
+      "voxel_sha256": "f9929c0b7a231e01cc71f42cce3a802ecf602c0c990248e4aa9ec137a3cfcc90"
+    },
+    {
+      "id": "shape_002839",
+      "image_sha256": "bffd4ec5fa8e57556d1a87db55ffe23a97523ba1b8488b8a209a0dc7082e32ed",
+      "voxel_sha256": "f78c0903f57c45b4818205b69746fc0b6e21bb91bf23c9dfb3466abe79f9c163"
+    },
+    {
+      "id": "shape_000516",
+      "image_sha256": "a3fb4ca697a6e07d2354b850af9d132b9cf5a139b9ec635d72014f9a438347e7",
+      "voxel_sha256": "837ab092f4f8af07b97f9ff7e781bfacc73d8ad3e75b700e48f8df7cf8876560"
+    },
+    {
+      "id": "shape_000510",
+      "image_sha256": "2c3ae9d475120f05d7bfe6efce748ef72d30acc44b057d8c7222c314b6d103f0",
+      "voxel_sha256": "f4919e2eea1c2aef349d4c85a9b7b5b8e01d9e1539545e8e13258f13919145df"
+    },
+    {
+      "id": "shape_003169",
+      "image_sha256": "22004a5bc717c05fe4f717f1dd9cf1c2d843850141bcfe6a8ec8a719c039200f",
+      "voxel_sha256": "bd377541fec7a4d296d0c828a8b6489e80b2d7ede9563dd50a75247449a112cc"
+    },
+    {
+      "id": "shape_002881",
+      "image_sha256": "66cf330dd4b387d89571c70061570b96d2e810a39ea8c59de0cd0f2a048679b3",
+      "voxel_sha256": "0d43d5a30c88f04afc2e2c0c3a699556e703ad69ea10a9e0777a0561ee4f6472"
+    },
+    {
+      "id": "shape_002965",
+      "image_sha256": "9d02ad4cdac784759cbe19e16277c86ea62e2562e8d872cfba18a30ddc57eeba",
+      "voxel_sha256": "5cf2d7eef3c4875bc2a23d363de1dcfa381ad0435a866e87d81eac4b9da1aff2"
+    },
+    {
+      "id": "shape_001407",
+      "image_sha256": "7e533ac4343288fe91c561c0d85f6ada4e94c2827647be22aac42cb812603d44",
+      "voxel_sha256": "f179ac8ea869ec4227f36e5190169446bcd07c059a72edca1ca7c6635986a70f"
+    },
+    {
+      "id": "shape_002569",
+      "image_sha256": "68d947ea39cf188cc963ab17391c8825455b63f6e760f884e3683d8b4d169eba",
+      "voxel_sha256": "2a9e0fe5729a9f2a391ae2182c85913165812b01f43282b243f29e1b8700a7c6"
+    },
+    {
+      "id": "shape_002243",
+      "image_sha256": "fb248429dc45b6172a28bde934c936a5c532a27bf8245bf1767d43992625de7c",
+      "voxel_sha256": "4957189e2019d7814dd517d3bc8705dc9fbfc8e7e0336ff102141dde1072143b"
+    },
+    {
+      "id": "shape_000872",
+      "image_sha256": "2ab6ddefa1ce1e94ec19b4eb6355f52887e6f318df59469a2b72a29d9a6ee775",
+      "voxel_sha256": "74853af1f7fdeb55a920cbfaa0b9476c247d8a3cee66bac6e15dac8f776fb583"
+    },
+    {
+      "id": "shape_003089",
+      "image_sha256": "7186148b7fb187c24dc00444d1677b04ce752666f7763b72383f3398144e849f",
+      "voxel_sha256": "a0a2c0b42dace93c387b6d6367d1c183f5f145238668b47cb10d51d31c3fbc9a"
+    },
+    {
+      "id": "shape_000435",
+      "image_sha256": "e2002119dd965663cb0e64f48a4d7d3695b05af82c41d0064e3843d329c82cc3",
+      "voxel_sha256": "ba63220552bf47b4bd7c5f514681802618bfbbd4184a8e9c5a9f8503e0c64030"
+    },
+    {
+      "id": "shape_003271",
+      "image_sha256": "4a92802dbf54d470554171a880f225de9dadcb84f47b727cbe327f34b0a1b4ae",
+      "voxel_sha256": "0081e06701b2788cb345ce8ec2ad842320276f009e30b88fe41adbede76f6ae8"
+    },
+    {
+      "id": "shape_000797",
+      "image_sha256": "fd048738c6448123b64c683f9bbba91cd1bca9accb1edf0079fef19082658df8",
+      "voxel_sha256": "709edca3dc366979b43dcd416f214408a9bb8f0b77fb2297a8a49cb9e81fca24"
+    },
+    {
+      "id": "shape_000479",
+      "image_sha256": "7853c85ceae57cee07d7d583387b7f89792c3ec7e5a10c35081ee8d54daf2b33",
+      "voxel_sha256": "9d7702bc9ffed5950791ab9a7ffaab8b0662f4e38a4047609dfba71fa01616ea"
+    },
+    {
+      "id": "shape_002721",
+      "image_sha256": "953a1f7f7dc58b91fbb54aba1326097ce2f4b61e82e234c308de134c9439e0b1",
+      "voxel_sha256": "a1fa10319ce18d0053fe09f1c7049697f0c9114177acd98666c6e4d026916363"
+    },
+    {
+      "id": "shape_002134",
+      "image_sha256": "f48b46f83e076bdad2707d2e31c6606f288943f60b837ee8c5dfd14ca6ebea64",
+      "voxel_sha256": "8c2d73ac9bdff88ecac88b9060624ce731068bdc4e6206b30fa4d93b11b69a85"
+    },
+    {
+      "id": "shape_001069",
+      "image_sha256": "5246f756492cf491d67c5e7c0d32f43046314cea42d05c7318eac9d79ff40ea8",
+      "voxel_sha256": "c069eade1194d8aa4c6bca0a6f75ec64e8953d3e6d0999767c95725f99f05f17"
+    },
+    {
+      "id": "shape_001053",
+      "image_sha256": "0be9e7c381d4012a7bc0426fc6bc9de67a7adbd653162d0730ab6465dc9e2ff9",
+      "voxel_sha256": "1040a4d745cdedbc349a4ca8a9015d9a558a11d1668119e822915832a74ebda0"
+    },
+    {
+      "id": "shape_000686",
+      "image_sha256": "01815b2da8cff64bf72b05ffc08701b84f94eb08a18bb025eadd3388e8d90e9c",
+      "voxel_sha256": "5c9116bed38b9272f4dc4ea8ab72fe44d20a6bd76a905fd5b2383386d6af1067"
+    },
+    {
+      "id": "shape_002596",
+      "image_sha256": "d8d89bd29747b0b90a128019d1299ae6bf60d5b386c86d3c20a106d060493ab6",
+      "voxel_sha256": "d8cc211d9f8eb746d9d71cd015d55faf87b2ab34ba6fd1f7f097f529b0c29139"
+    },
+    {
+      "id": "shape_003165",
+      "image_sha256": "23143c0a0bccbef58813df4ae472a8b5b1b368f84f1e01ca9a2473d37bd92fc7",
+      "voxel_sha256": "d6636aac8340d977773b2c90f7bd07b4cb159328e3ebda8777a773f65761eced"
+    }
+  ]
+}

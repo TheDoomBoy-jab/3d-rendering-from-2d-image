@@ -1,0 +1,91 @@
+{
+  "architecture": "compact image-patch encoder + voxel cross-attention, trained from scratch",
+  "note": "Subset experiment; not the pretrained ViT notebook and not proof of generalization to other datasets",
+  "seed": 42,
+  "available_pairs": 3300,
+  "selected_pairs": 384,
+  "epochs": 8,
+  "batch_size": 4,
+  "tensorflow": "2.21.0",
+  "seconds": 135.8692422919994,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.056876658670493026,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.14852924644947052,
+        "mean_voxel_iou": 0.17585251993918663
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.032978912926654315,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.1271863877773285,
+        "mean_voxel_iou": 0.19010749639691343
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.03092904386124504,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.12361602485179901,
+        "mean_voxel_iou": 0.18039181519706465
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.030790979209453312,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.12607716023921967,
+        "mean_voxel_iou": 0.18742440215442546
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.030563897439348165,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.1277257800102234,
+        "mean_voxel_iou": 0.2040014133842531
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.030339563571250262,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.11975789815187454,
+        "mean_voxel_iou": 0.1721367988791692
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.030422353533221716,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.11833444982767105,
+        "mean_voxel_iou": 0.15086821486430213
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.03036072349815226,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.11623025685548782,
+        "mean_voxel_iou": 0.12382809324771675
+      }
+    }
+  ],
+  "test": {
+    "samples": 58,
+    "tsdf_mae": 0.11625193059444427,
+    "mean_voxel_iou": 0.1332437076715804
+  },
+  "checkpoint_reload_verified": true
+}

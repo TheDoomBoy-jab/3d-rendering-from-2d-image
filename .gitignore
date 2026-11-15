@@ -3,3 +3,5 @@ __pycache__/
 .ipynb_checkpoints/
 *.csv
 *.zip
+*.weights.h5
+results/**/test_predictions.npz

@@ -1,134 +1,32 @@
+# Single-image voxel reconstruction experiments
 
+A reproducible local experiment that maps an RGB object image to a 32³ signed-distance field. The locally available dataset contains shoe-like objects; the old cars description was incorrect for this dataset.
 
-A deep learning pipeline that reconstructs 3D geometry of objects (cars) from a single 2D image using a **Vision Transformer (ViT) encoder** and a **voxel cross-attention decoder**, predicting a **Truncated Signed Distance Field (TSDF)** grid and extracting a 3D mesh via Marching Cubes.
+## Verified training path
 
----
-
-
-This project tackles the challenging problem of **single-image 3D reconstruction**. Given one RGB image of an object, the model predicts its full 3D shape as a TSDF voxel grid, which is then converted into a renderable `.obj` mesh file.
-
-**Architecture:**
-- **Encoder:** `google/vit-base-patch16-224-in21k` (pretrained Vision Transformer via HuggingFace Transformers)
-- **Decoder:** Custom Voxel Cross-Attention Decoder using multi-head attention
-- **Output:** 3D TSDF grid → Marching Cubes → `.obj` mesh
-
----
-
-
-```
-Input Image (224×224×3)
-        ↓
-   ViT Encoder (patch features: 196 × 768)
-        ↓
-Voxel Cross-Attention Decoder
-        ↓
-   TSDF Grid (32×32×32)
-        ↓
-  Marching Cubes (skimage)
-        ↓
-  3D Mesh (.obj file)
+```sh
+python train_local.py --data /path/to/ShapeNet_dataset --output results/cnn_content_holdout --limit 384 --epochs 25 --architecture cnn
+python test_geometry.py
 ```
 
----
+Dependencies: Python, TensorFlow (tested with 2.21.0), NumPy, SciPy, Pillow. Matplotlib is optional for plots.
 
+The pipeline matches image/voxel IDs, rejects unmatched pairs, checks binary occupancy, converts occupancy to signed distance with the correct coordinate spacing, and normalizes images once. Identical image or voxel files are grouped within a split. It saves split IDs and content hashes, selects a checkpoint using validation MAE, evaluates separate test data and verifies checkpoint reload predictions.
 
-```bash
-pip install tf-keras
-pip install "transformers<5.0.0"
-pip install scikit-image plotly
-pip install open3d
-pip install scipy
-```
+## Measured results
 
+This is an exploratory 384-pair subset of 3,300 available pairs, seed 42, with 58 test examples. Voxel IoU is averaged per example. These are subset results, not an official benchmark or proof of performance on unseen object categories.
 
----
+| Model | Test TSDF MAE | Test mean voxel IoU |
+|---|---:|---:|
+| Mean training shape | 0.04227 | 0.3497 |
+| Compact cross-attention, 8 epochs | 0.11610 | 0.1496 |
+| CNN decoder, 25 epochs | 0.02371 | 0.4360 |
 
+The cross-attention model underperformed the mean-shape baseline. The CNN baseline improved on it. Both models are trained from scratch; neither is the historical notebook's pretrained ViT. Model choices were explored during this review, so a new external dataset is needed for a confirmatory evaluation.
 
+See `results/cnn_content_holdout/metrics.json` for epoch history, `split.json` for content hashes, and `best.weights.h5` for the locally saved checkpoint. `results/local` is a preliminary run whose ID-only split shared voxel content; do not use it as an unseen-geometry benchmark. The historical notebook remains an exploratory reference, not the verified entry point.
 
-The dataset consists of paired image-voxel samples:
+## Mesh export
 
-| Folder | Description |
-|--------|-------------|
-| `/kaggle/input/.../images/` | `.jpg` / `.png` input images |
-| `/kaggle/input/.../voxels/` | `.npy` ground truth voxel grids |
-
-Files are matched by sorted order. Unmatched extras are trimmed automatically.
-
----
-
-
-
-**Loss Functions:**
-
-- **Surface-Weighted L1 Loss** — Emphasizes accuracy near the object surface (where TSDF ≈ 0), with a configurable threshold `tau`.
-- **Eikonal Loss** — Regularizes the predicted field so gradients have unit norm, encouraging a valid signed distance function geometry.
-
-**Combined Loss:**
-```
-total_loss = shape_loss + (eikonal_weight × eikonal_loss)
-```
-
-**Hyperparameters:**
-
-| Parameter | Value |
-|-----------|-------|
-| Optimizer | Adam |
-| Learning Rate | 1e-4 |
-| Epochs | 50 |
-| Eikonal Weight | 0.1 |
-| TSDF Threshold (tau) | 0.1 |
-
----
-
-
-
-The notebook includes:
-- **2D slice visualization** of the predicted TSDF grid (horizontal & vertical cross-sections) using `matplotlib` with a seismic colormap
-- **Gaussian smoothing** of slices via `scipy.ndimage` for cleaner output
-- **Interactive 3D mesh rendering** using `plotly` trisurf
-
----
-
-
-
-| File | Description |
-|------|-------------|
-| `reconstructed_car.obj` | 3D mesh extracted via Marching Cubes |
-| `m4_reconstructor_weights.h5` | Saved model weights |
-
----
-
-
-
-1. Set up the environment variable before imports:
-```python
-import os
-os.environ["TF_USE_LEGACY_KERAS"] = "1"
-```
-
-2. Build and run the model:
-```python
-model = build_3d_pipeline(grid_size=32, embed_dim=768)
-predicted_tsdf = model(input_image, training=False)
-```
-
-3. Extract and save the mesh:
-```python
-from skimage import measure
-verts, faces, normals, values = measure.marching_cubes(tsdf_grid, level=0.0)
-# Save as .obj ...
-```
-
----
-
-
-
-- The ViT model is loaded with `use_safetensors=False` due to compatibility constraints on Kaggle.
-- `OPEN3D_CPU_RENDERING=true` is required for Open3D to work in headless Kaggle environments.
-- The model output on untrained weights produces noise — training on paired image-voxel data is required for meaningful reconstruction.
-
----
-
-
-
-This project is open for research and educational use.
+`python export_voxel_mesh.py results/cnn_content_holdout/test_predictions.npz results/cnn_content_holdout/prediction.obj` exports exposed occupied-voxel faces without extra dependencies. This yields a blocky OBJ mesh, not a Marching Cubes surface.

@@ -1,0 +1,248 @@
+{
+  "mean_training_shape_baseline": {
+    "tsdf_mae": 0.042265258729457855,
+    "mean_voxel_iou": 0.3497080447237018
+  },
+  "architecture": "cnn, trained from scratch",
+  "note": "Subset experiment; not the pretrained ViT notebook and not proof of generalization to other datasets",
+  "seed": 42,
+  "available_pairs": 3300,
+  "selected_pairs": 384,
+  "epochs": 25,
+  "batch_size": 4,
+  "tensorflow": "2.21.0",
+  "seconds": 41.7509932499961,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.039847635427740086,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.050743285566568375,
+        "mean_voxel_iou": 0.3060272017739851
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.013648197777680497,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.04032958298921585,
+        "mean_voxel_iou": 0.3096962728088033
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.012501800196495518,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.03512544184923172,
+        "mean_voxel_iou": 0.31034119745375455
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.012016236823774985,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.0361778698861599,
+        "mean_voxel_iou": 0.2878489961718749
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.01181551912771677,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.03266313299536705,
+        "mean_voxel_iou": 0.3348398469857288
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.01126673874625964,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.031962499022483826,
+        "mean_voxel_iou": 0.33761380096891985
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.01109643947722307,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.03158433735370636,
+        "mean_voxel_iou": 0.3458211390593791
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.010912527775030528,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.02967153489589691,
+        "mean_voxel_iou": 0.33574364132146345
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.010831134143605162,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.030211281031370163,
+        "mean_voxel_iou": 0.34161744501595437
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.010591361977493585,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.02944147028028965,
+        "mean_voxel_iou": 0.3530513091108709
+      }
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.010354146166746295,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.028064314275979996,
+        "mean_voxel_iou": 0.35083106273984266
+      }
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.010060388386360745,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.027951542288064957,
+        "mean_voxel_iou": 0.3667978238560716
+      }
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.0098108546808362,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.029294969514012337,
+        "mean_voxel_iou": 0.3721978516019748
+      }
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.009815302649651891,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.029603177681565285,
+        "mean_voxel_iou": 0.35930172144277034
+      }
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.00964410808771404,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.027605073526501656,
+        "mean_voxel_iou": 0.3726669162348961
+      }
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.009560888264773052,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.028219345957040787,
+        "mean_voxel_iou": 0.37684372988389303
+      }
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.009433089908379228,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.027458693832159042,
+        "mean_voxel_iou": 0.3829941028223273
+      }
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.009099308331844523,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.026393430307507515,
+        "mean_voxel_iou": 0.3899236474317021
+      }
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.008942857308229848,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.026337536051869392,
+        "mean_voxel_iou": 0.3939963773376529
+      }
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.008945225112473787,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.02765064314007759,
+        "mean_voxel_iou": 0.39673835826545284
+      }
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.00881009347347626,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.026247071102261543,
+        "mean_voxel_iou": 0.3951153311506864
+      }
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.00875974317261977,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.026154302060604095,
+        "mean_voxel_iou": 0.3963981651931569
+      }
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.00860836241505484,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.02949652448296547,
+        "mean_voxel_iou": 0.38749834771821895
+      }
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.00884862217023524,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.025334982201457024,
+        "mean_voxel_iou": 0.40167492651168923
+      }
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.008454078516519782,
+      "validation": {
+        "samples": 58,
+        "tsdf_mae": 0.025162238627672195,
+        "mean_voxel_iou": 0.40923255992304
+      }
+    }
+  ],
+  "test": {
+    "samples": 58,
+    "tsdf_mae": 0.023705527186393738,
+    "mean_voxel_iou": 0.436005158734416
+  },
+  "checkpoint_reload_verified": true
+}
