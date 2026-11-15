@@ -1,0 +1,21 @@
+{
+  "input_image": "input.jpg",
+  "input_sha256": "1e7f9c233c7ba430a5736eed5612dac40ac6513f26f1c3fe4b8b0ac41b55f34a",
+  "weights": "../../results/cnn_content_holdout/best.weights.h5",
+  "weights_sha256": "8d7cd18395b08e34881c9e2c4ed9eac9d2c3a2727dc76d7674bc1df297f7400e",
+  "architecture": "cnn",
+  "grid_shape": [
+    32,
+    32,
+    32
+  ],
+  "occupied_voxels": 18847,
+  "inference_seconds": 0.012647834009840153,
+  "mesh": {
+    "path": "prediction.obj",
+    "vertices": 13257,
+    "exposed_quads": 14064
+  },
+  "note": "Exploratory shoe-domain reconstruction. No accuracy metric is available without paired 3D ground truth.",
+  "path_base": "Directory containing result.json"
+}

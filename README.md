@@ -44,3 +44,20 @@ The default checkpoint is `results/cnn_content_holdout/best.weights.h5`. It is a
 The command writes `preview.png`, `prediction.npy`, `prediction.obj`, and `result.json` into `results/inference/`; use `--output /path/to/folder` to change the destination. The OBJ can be opened in a mesh viewer such as Blender. If no voxels are occupied, it reports that result and omits the mesh. Repeated runs replace the files in the output folder.
 
 Use one centered shoe-like object, preferably with a plain background and a view similar to the training images. The input is resized to 64×64 and uses the same preprocessing as training. Other object categories, clutter and unusual views may produce poor or generic shapes. This is an exploratory 32³ occupancy model; an arbitrary photo has no measured reconstruction accuracy without a paired 3D target.
+
+## External image the model was not trained on
+
+![External web photo and the model's actual voxel prediction](examples/external_converse/preview.png)
+
+This is a natural photo of shoes being worn, selected outside the local dataset before inference. It is [Converse Shoes.jpg by Wilfredor](https://commons.wikimedia.org/wiki/File:Converse_Shoes.jpg), released under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The published thumbnail is included as [input.jpg](examples/external_converse/input.jpg); source URLs, license and hashes are recorded in [source.json](examples/external_converse/source.json).
+
+The overlap check verified all 384 manifest entries, including 268 training images, against the local dataset. It found no identical file or identical preprocessed 64×64 RGB input among all 3,300 local images. The original full-resolution download also had no file-hash match. This checks exact overlap; it does not rule out every visually similar or transformed near-duplicate. See [overlap-check.json](examples/external_converse/overlap-check.json).
+
+**This example fails visually.** The unchanged CNN predicts a mostly filled cube rather than a recognizable shoe. The cluttered scene and legs differ substantially from the isolated shoe-like training images. The successful inference run does not establish successful reconstruction or generalization. There is no paired 3D ground truth for a geometric accuracy score, and the model was not retrained on this photo.
+
+The actual [OBJ mesh](examples/external_converse/prediction.obj), [voxel field](examples/external_converse/prediction.npy) and [run metadata](examples/external_converse/result.json) are included. With the local trained checkpoint, reproduce the run and duplicate check using:
+
+```sh
+python predict_image.py --image examples/external_converse/input.jpg --output results/inference/external_converse
+python check_image_overlap.py --image examples/external_converse/input.jpg --data /path/to/ShapeNet_dataset --output results/inference/external_converse/overlap-check.json
+```

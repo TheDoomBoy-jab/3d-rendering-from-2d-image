@@ -1,0 +1,19 @@
+{
+  "source_page": "https://commons.wikimedia.org/wiki/File:Converse_Shoes.jpg",
+  "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Converse_Shoes.jpg",
+  "downloaded_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Converse_Shoes.jpg/960px-Converse_Shoes.jpg",
+  "title": "Converse Shoes.jpg",
+  "author": "Wilfredor",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "download_variant": "Published 960-pixel-wide thumbnail; no manual crop or background removal.",
+  "original_file_sha256": "32eebf68efc45edb909d170d82e4424dc342f45a3e30f8625cd890c6c26cb07f",
+  "original_file_byte_matches_in_local_collection": [],
+  "input_file_sha256": "1e7f9c233c7ba430a5736eed5612dac40ac6513f26f1c3fe4b8b0ac41b55f34a",
+  "selected_before_inference": true,
+  "selection": "Manually selected external photo, not a uniform random sample.",
+  "checkpoint_sha256": "8d7cd18395b08e34881c9e2c4ed9eac9d2c3a2727dc76d7674bc1df297f7400e",
+  "retrained_or_finetuned_for_this_image": false,
+  "recorded_at_utc": "2026-11-15T22:32:15.283830+00:00",
+  "assessment": "Qualitative failure: the scene produces a mostly filled cube, not a recognizable shoe. No paired 3D target is available for IoU or geometric accuracy."
+}

@@ -1,0 +1,16 @@
+{
+  "input_sha256": "1e7f9c233c7ba430a5736eed5612dac40ac6513f26f1c3fe4b8b0ac41b55f34a",
+  "manifest_sha256": "5412b2dd96c5080611f3b61b0435a3b468b8c66d436be735621c2bb4b7a33824",
+  "dataset_images_checked": 3300,
+  "verified_manifest_images": 384,
+  "split_sizes": {
+    "train": 268,
+    "validation": 58,
+    "test": 58
+  },
+  "byte_matches": [],
+  "model_input_pixel_matches": [],
+  "no_exact_overlap_found": true,
+  "comparison": "File SHA-256 and exact RGB pixels after the training pipeline resize to 64x64 and normalization.",
+  "limitation": "Does not exclude visually similar images or every possible transformed near-duplicate."
+}
