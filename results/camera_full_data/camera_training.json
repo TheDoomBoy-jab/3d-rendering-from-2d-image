@@ -1,0 +1,96 @@
+{
+  "model": "camera",
+  "parameters": 1104993,
+  "epochs": 14,
+  "seed": 0,
+  "training_pairs": 2976,
+  "best_validation_iou": 0.5987015383496863,
+  "seconds": 3273,
+  "tensorflow": "2.22.0",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0209476066532956,
+      "validation_iou": 0.3498216519262182,
+      "threshold": 0.2
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7975373617423478,
+      "validation_iou": 0.5169254111918222,
+      "threshold": 0.35
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7689624057021193,
+      "validation_iou": 0.557873423582079,
+      "threshold": 0.25
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.7392183920388581,
+      "validation_iou": 0.5606529233427155,
+      "threshold": 0.3
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.7178310181504937,
+      "validation_iou": 0.5772972620471928,
+      "threshold": 0.35
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6969984898003199,
+      "validation_iou": 0.5777203649333091,
+      "threshold": 0.35
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6686731958261101,
+      "validation_iou": 0.593095145813256,
+      "threshold": 0.45
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6404206163139754,
+      "validation_iou": 0.5959859309542933,
+      "threshold": 0.35
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6105445318965501,
+      "validation_iou": 0.5975282364359369,
+      "threshold": 0.4
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.5808726626057779,
+      "validation_iou": 0.5796936057715805,
+      "threshold": 0.4
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.5494888620350951,
+      "validation_iou": 0.5819215368977894,
+      "threshold": 0.35
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.5240679493834896,
+      "validation_iou": 0.5971173818575266,
+      "threshold": 0.35
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.5060815155826589,
+      "validation_iou": 0.5987015383496863,
+      "threshold": 0.3
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.49910867422498684,
+      "validation_iou": 0.5974071187123496,
+      "threshold": 0.3
+    }
+  ]
+}
