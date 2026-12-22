@@ -84,7 +84,7 @@ def main():
         'occupied_voxels': occupied,
         'inference_seconds': elapsed,
         'mesh': mesh,
-        'note': 'Exploratory shoe-domain reconstruction. No accuracy metric is available without paired 3D ground truth.',
+        'note': 'Exploratory reconstruction trained on car renders. No accuracy metric is available without paired 3D ground truth.',
     }
     (args.output / 'result.json').write_text(json.dumps(result, indent=2) + '\n')
     print(json.dumps(result, indent=2))
